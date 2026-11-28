@@ -1,5 +1,138 @@
 [
   {
+    "title": "Granite Switch 4.1.1 — Update models like you update software",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-10-29T13:37:07.000Z"
+  },
+  {
+    "title": "We urgently need to monitor AI agents’ actions in real time",
+    "link": "https://www.technologyreview.com/2026/10/29/1147824/monitor-ai-agents-actions-real-time/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-10-29T10:11:12.000Z"
+  },
+  {
+    "title": "AI has come for Arizona’s water",
+    "link": "https://www.theverge.com/cs/features/1016650/arizona-water-data-center-tsmc",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-10-29T10:00:04.000Z"
+  },
+  {
+    "title": "I Gave My Blood to the AI Death Clock",
+    "link": "https://www.wired.com/story/i-gave-an-ai-death-clock-my-blood/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-10-29T10:00:00.000Z"
+  },
+  {
+    "title": "How we detect frontier model misalignment",
+    "link": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-10-29T09:00:00.000Z"
+  },
+  {
+    "title": "How Ropes & Gray is developing AI for transactional diligence",
+    "link": "https://openai.com/index/ropes-gray-ai-diligence",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-10-29T07:00:00.000Z"
+  },
+  {
+    "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
+    "link": "https://huggingface.co/blog/announcing-project-protostar",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-10-29T00:00:00.000Z"
+  },
+  {
+    "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
+    "link": "https://huggingface.co/blog/mistral-large4",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-10-29T00:00:00.000Z"
+  },
+  {
+    "title": "Adam Mosseri says negativity around AI is ‘going to get worse’",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1021644/adam-mosseri-instagram-ai-negativity",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-10-28T23:05:39.000Z"
+  },
+  {
+    "title": "Microsoft just shared Azure&#8217;s actual revenue in dollars: $33.2 billion",
+    "link": "https://techcrunch.com/2026/10/28/microsoft-just-shared-azures-actual-revenue-in-dollars-33-2-billion/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-10-28T21:58:32.000Z"
+  },
+  {
+    "title": "Google expands AI Search ads globally as core ad growth slows",
+    "link": "https://techcrunch.com/2026/10/28/google-expands-ai-search-ads-globally-as-core-ad-growth-slows/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-10-28T21:48:37.000Z"
+  },
+  {
+    "title": "Microsoft recorded $10 billion in revenue from OpenAI",
+    "link": "https://techcrunch.com/2026/10/28/microsoft-recorded-10-billion-in-revenue-from-openai/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-10-28T21:34:30.000Z"
+  },
+  {
+    "title": "Akai is embracing vibe-coded mods with an open-source MPC",
+    "link": "https://www.theverge.com/gadgets/1021405/akai-open-source-mpc-sample-key",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-10-28T21:34:04.000Z"
+  },
+  {
+    "title": "Creating AI value with enterprise context",
+    "link": "https://www.technologyreview.com/2026/10/28/1147709/creating-ai-value-with-enterprise-context/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-10-28T20:32:02.000Z"
+  },
+  {
+    "title": "Google announces Gemini 4 Carbon, its latest frontier AI model that you can&#039;t use",
+    "link": "https://arstechnica.com/ai/2026/10/google-announces-gemini-4-carbon-its-latest-frontier-ai-model-that-you-cant-use/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-10-28T18:47:27.000Z"
+  },
+  {
+    "title": "I Put a Bunch of AI Agents in Charge of a Fantasy Soccer Team. They’re Not Better Than Humans—Yet",
+    "link": "https://www.wired.com/story/i-put-ai-agents-in-charge-of-a-fantasy-team/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-10-28T18:30:00.000Z"
+  },
+  {
+    "title": "Google AI gets cagey when asked who won the 2020 elections",
+    "link": "https://arstechnica.com/ai/2026/10/google-ai-gets-cagey-when-asked-who-won-the-2020-elections/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-10-28T17:46:32.000Z"
+  },
+  {
+    "title": "Gemini 4 Carbon: Our next frontier model",
+    "link": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+    "source": "Google DeepMind",
+    "category": "Research",
+    "pubDate": "2026-10-28T17:00:58.000Z"
+  },
+  {
+    "title": "NVIDIA Nemotron 3.5 Transcribe and Granary v2: Intelligent Multilingual Transcription You Can Prompt and Adapt",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-10-28T14:58:17.000Z"
+  },
+  {
     "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
     "link": "https://openai.com/index/openai-servicenow-partnership-expansion",
     "source": "OpenAI",
