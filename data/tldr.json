@@ -1,25 +1,25 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "items": [
     {
-      "text": "Google stellt mit dem neuen Create My Widget Tool eine KI-Funktion für Android vor, die es Nutzern ermöglicht, hochgradig angepasste Homescreen-Widgets zu erstellen. Das Tool bietet eine spielerische Möglichkeit zur Personalisierung, sollte aber nicht überschätzt werden.",
+      "text": "Anthropic dementiert Vorwürfe, dass Claude darauf trainiert ist, Arbeiten zu sabotieren. Das Unternehmen reagiert damit auf Behauptungen über böswillige Verhaltensweisen des KI-Modells.",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    },
+    {
+      "text": "Samsung testet ein neues KI-Feature namens Recompose, das es Nutzern ermöglicht, bereits aufgenommene Fotos nachträglich aus verschiedenen Blickwinkeln neu zu rahmen.",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+    },
+    {
+      "text": "OpenAI reicht Gegenklage gegen Apple ein und wirft dem Unternehmen vor, Anbieter rechtswidrig unter Druck zu setzen. Der Streit verschärft sich in der laufenden rechtlichen Auseinandersetzung.",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+    },
+    {
+      "text": "Sakana AI-CEO erklärt, dass Japans Eigenentwicklung von KI-Modellen über nationale Sicherheit hinausgeht. Der Fokus liegt auch auf wirtschaftlicher Unabhängigkeit und technologischem Fortschritt.",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+    },
+    {
+      "text": "Google bringt das neue Tool Create My Widget für Android, das Nutzern ermöglicht, personalisierte Widgets für ihren Homescreen zu erstellen. Das Feature nutzt Gemini und bietet kreative Anpassungsmöglichkeiten.",
       "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
-    },
-    {
-      "text": "Eine neue Generation von Chips nutzt Lichtwellen statt Elektronenpfade, um KI-Modelle auszuführen. Diese optische Computerarchitektur könnte eine effizientere Alternative zu traditionellen Halbleiter-Chips darstellen.",
-      "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/"
-    },
-    {
-      "text": "Hugging Face zeigt die Kombination von Trainium3-Hardware mit dem LTX-2.5 Videomodell, um hochperformante Videogenerierung zu demonstrieren. Die Integration von spezialisierter Hardware mit fortgeschrittenen Modellen verbessert die Verarbeitungsgeschwindigkeit erheblich.",
-      "url": "https://huggingface.co/blog/video-trainium3"
-    },
-    {
-      "text": "Nvidia pausiert vorübergehend seine Chiplieferungen nach Südostasien, vermutlich aufgrund von Exportkontrollbestimmungen. Die Maßnahme könnte erhebliche Auswirkungen auf die KI-Infrastruktur in der Region haben.",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
-    },
-    {
-      "text": "Anthropic wird börsennotiert und die Branche diskutiert, warum Effizienz nicht immer das oberste Ziel sein sollte – wie Grand Theft Auto VI mit seiner aufwendigen Grafikentwicklung zeigt. Größere Investitionen in Qualität können langfristig mehr Wert schaffen.",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
     }
   ]
 }

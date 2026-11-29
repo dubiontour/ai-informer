@@ -1,5 +1,33 @@
 [
   {
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-28T20:45:00.000Z"
+  },
+  {
+    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-28T18:54:58.000Z"
+  },
+  {
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-28T17:46:47.000Z"
+  },
+  {
+    "title": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
+    "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-28T14:00:00.000Z"
+  },
+  {
     "title": "Android’s DIY widgets are a bit of vibe-coding fun",
     "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
     "source": "The Verge AI",
@@ -2812,131 +2840,5 @@
     "source": "Hacker News AI",
     "category": "Community",
     "pubDate": "2026-10-30T14:08:20.000Z"
-  },
-  {
-    "title": "Making it easier for websites to express AI training preferences",
-    "link": "https://openai.com/index/helping-websites-express-ai-training-preferences",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-10-30T09:30:00.000Z"
-  },
-  {
-    "title": "Community safety report and new protections for teens",
-    "link": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-10-30T09:00:00.000Z"
-  },
-  {
-    "title": "You don&#8217;t need to believe in a god to get a religious exemption from using AI at work",
-    "link": "https://techcrunch.com/2026/10/29/you-dont-need-to-believe-in-a-god-to-get-a-religious-exemption-from-using-ai-at-work/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-10-30T01:20:48.000Z"
-  },
-  {
-    "title": "Fair use benefits everyone",
-    "link": "https://openai.com/index/fair-use-benefits-everyone",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-10-30T00:00:00.000Z"
-  },
-  {
-    "title": "AWS will be a $1T business, Jassy says — but first, it will spend big",
-    "link": "https://techcrunch.com/2026/10/29/aws-will-be-a-1t-business-jassy-says-but-first-it-will-spend-big/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-10-29T23:42:22.000Z"
-  },
-  {
-    "title": "Building an AI-native engineering org",
-    "link": "https://twitter.com/sgondala2/status/2115832070274723875",
-    "source": "Hacker News AI",
-    "category": "Community",
-    "pubDate": "2026-10-29T21:58:34.000Z"
-  },
-  {
-    "title": "We ran AI agent swarms in Minecraft and Mindustry",
-    "link": "https://labs.ycombinator.com/projects/games/index.html",
-    "source": "Hacker News AI",
-    "category": "Community",
-    "pubDate": "2026-10-29T21:40:28.000Z"
-  },
-  {
-    "title": "As search traffic dries up, Reddit announces it&#8217;s shifting to a logged-in experience",
-    "link": "https://techcrunch.com/2026/10/29/as-search-traffic-dries-up-reddit-announces-its-shifting-to-a-logged-in-experience/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-10-29T20:08:31.000Z"
-  },
-  {
-    "title": "Trump declares robot imports a national security threat",
-    "link": "https://arstechnica.com/gadgets/2026/10/trump-declares-robot-imports-a-national-security-threat/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-10-29T19:07:53.000Z"
-  },
-  {
-    "title": "You can generate and edit Google Docs files directly in Gemini chats now",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1022519/google-gemini-file-editing-documents-pdfs",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-10-29T18:45:31.000Z"
-  },
-  {
-    "title": "A Defense Contractor Gave Their Personal AI Agent Access to a Secure Pentagon System",
-    "link": "https://www.wired.com/story/a-defense-contractor-gave-their-personal-ai-agent-access-to-a-secure-pentagon-system/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-10-29T18:39:43.000Z"
-  },
-  {
-    "title": "An updated Model Spec for more capable and beneficial AI",
-    "link": "https://openai.com/index/updated-model-spec",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-10-29T17:00:00.000Z"
-  },
-  {
-    "title": "Google admits AI search makes less money, but it&#039;s fixing that with more ads",
-    "link": "https://arstechnica.com/gadgets/2026/10/google-admits-ai-search-makes-less-money-but-its-fixing-that-with-more-ads/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-10-29T16:24:55.000Z"
-  },
-  {
-    "title": "Microsoft’s AI future has fewer jobs",
-    "link": "https://www.theverge.com/tech/1022023/microsoft-exit-offer-layoffs-notepad",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-10-29T16:00:00.000Z"
-  },
-  {
-    "title": "Launch HN: Simantic (YC F26) – Firmware Simulation for AI Agents",
-    "link": "https://news.ycombinator.com/item?id=50291116",
-    "source": "Hacker News AI",
-    "category": "Community",
-    "pubDate": "2026-10-29T15:56:32.000Z"
-  },
-  {
-    "title": "The ‘Pain in the Ass’ Math That Could Save Vibe Coding From Itself",
-    "link": "https://www.wired.com/story/software-verification-is-the-hot-new-answer-to-the-ai-safety-crisis/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-10-29T15:00:00.000Z"
-  },
-  {
-    "title": "The NYT Cooking app is testing AI recipe modifications",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1022193/nyt-cooking-app-ai-recipe-modification-tool",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-10-29T14:39:37.000Z"
-  },
-  {
-    "title": "Mistral Says Its AI Model ‘Le Chonk’ Has Leapfrogged China in the Open-Weight Race",
-    "link": "https://www.wired.com/story/mistral-says-le-chonk-surpasses-chinese-models-cybersecurity/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-10-29T14:00:00.000Z"
   }
 ]
