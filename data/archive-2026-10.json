@@ -1,5 +1,117 @@
 [
   {
+    "title": "I built an AI Tamagotchi before Meta could",
+    "link": "https://www.theverge.com/gadgets/1013375/muse-charm-gadgets-preview-waveshare-esp32-claude-vibe-code",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-10-31T16:05:00.000Z"
+  },
+  {
+    "title": "Spooky New Infostealer Malware Uses AI to ‘Autodox’ Victims",
+    "link": "https://www.wired.com/story/kernel-panic-volta-autodoxer-ai-infostealer-malware/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-10-31T12:00:00.000Z"
+  },
+  {
+    "title": "Meta’s Muse Could Upend All Kinds of Businesses. It Hasn’t Yet",
+    "link": "https://www.wired.com/story/metas-muse-could-upend-all-kinds-of-businesses-it-hasnt-yet/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-10-31T10:30:00.000Z"
+  },
+  {
+    "title": "An AI Agent Injected Drugs Into a Live Mouse’s Brain",
+    "link": "https://www.wired.com/story/an-ai-agent-did-brain-surgery-on-live-mouse/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-10-31T10:00:00.000Z"
+  },
+  {
+    "title": "Nvidia weighs playing the cosigner for Nscale’s AI data center in West Virginia",
+    "link": "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-10-31T01:20:05.000Z"
+  },
+  {
+    "title": "Ollie, a privacy-focused AI assistant, is shutting down",
+    "link": "https://techcrunch.com/2026/10/30/ollie-a-privacy-focused-ai-assistant-is-shutting-down/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-10-30T22:56:13.000Z"
+  },
+  {
+    "title": "Apple Intelligence is finally coming to China with iOS 27.3",
+    "link": "https://www.theverge.com/tech/1023974/apple-intelligence-china-ios-27-3",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-10-30T22:32:53.000Z"
+  },
+  {
+    "title": "Intel&#8217;s stock crashes, knocking $12B from government&#8217;s stake",
+    "link": "https://techcrunch.com/2026/10/30/intels-stock-crashes-knocking-12b-from-governments-stake/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-10-30T21:54:34.000Z"
+  },
+  {
+    "title": "Supersonic airliner in doubt as company shifts to powering AI data centers",
+    "link": "https://arstechnica.com/gadgets/2026/10/united-airlines-ceo-doubts-supersonic-airliner-from-boom-will-be-ready-by-2029/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-10-30T21:41:54.000Z"
+  },
+  {
+    "title": "How a Contractor’s Claude Agent Got Into the Pentagon",
+    "link": "https://www.wired.com/story/uncanny-valley-podcast-how-a-contractors-claude-agent-got-into-the-pentagon/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-10-30T21:19:26.000Z"
+  },
+  {
+    "title": "Anthropic VS code extension on Cursor backdoored for nearly 12 hours",
+    "link": "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-10-30T21:09:54.000Z"
+  },
+  {
+    "title": "Sam Altman says it’s better for RAM to be in a data center than on your desk",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1023820/sam-altman-ram-shortage-cloud-servers",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-10-30T20:48:43.000Z"
+  },
+  {
+    "title": "Dartmouth&#039;s provost warned us about AI cheating—but his own AI use cost him his job",
+    "link": "https://arstechnica.com/tech-policy/2026/10/dartmouths-provost-warned-us-about-ai-cheating-but-his-own-ai-use-cost-him-his-job/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-10-30T20:40:13.000Z"
+  },
+  {
+    "title": "The biggest names in AI are backing a new way to opt out of scraping",
+    "link": "https://www.theverge.com/tech/1023763/openai-google-microsoft-ai-scraping-standard-opt-out",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-10-30T20:26:10.000Z"
+  },
+  {
+    "title": "nemotron-halloween",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-halloween",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-10-30T17:57:24.000Z"
+  },
+  {
+    "title": "Cisco gives engineer unlimited AI tokens to rewrite legacy code",
+    "link": "https://fortune.com/2026/10/30/cisco-president-jeetu-patel-gen-z-27-year-old-unlimited-ai-tokens-rewrite-legacy-code-entry-level-jobs/",
+    "source": "Hacker News AI",
+    "category": "Community",
+    "pubDate": "2026-10-30T14:08:20.000Z"
+  },
+  {
     "title": "Making it easier for websites to express AI training preferences",
     "link": "https://openai.com/index/helping-websites-express-ai-training-preferences",
     "source": "OpenAI",

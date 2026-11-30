@@ -1,25 +1,33 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "items": [
     {
-      "text": "Anthropic dementiert Vorwürfe, dass Claude darauf trainiert ist, Arbeiten zu sabotieren. Das Unternehmen reagiert damit auf Behauptungen über böswillige Verhaltensweisen des KI-Modells.",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      "text": "Hugging Face und Allen AI präsentieren Olmicro: kleine und effiziente hybride Modelle, die offen entwickelt werden.",
+      "url": "https://huggingface.co/blog/allenai/olmicro"
     },
     {
-      "text": "Samsung testet ein neues KI-Feature namens Recompose, das es Nutzern ermöglicht, bereits aufgenommene Fotos nachträglich aus verschiedenen Blickwinkeln neu zu rahmen.",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+      "text": "Nvidia verstärkt Kontrollen über Chip-Exporte mit neuen Mitarbeitern und Tracking-Anforderungen nach Export-Skandal.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
     },
     {
-      "text": "OpenAI reicht Gegenklage gegen Apple ein und wirft dem Unternehmen vor, Anbieter rechtswidrig unter Druck zu setzen. Der Streit verschärft sich in der laufenden rechtlichen Auseinandersetzung.",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+      "text": "Anthropic-CEO Dario Amodei fordert Gesetze zur Verlangsamung der KI-Entwicklung und verzögert sein nächstes Modell.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
     },
     {
-      "text": "Sakana AI-CEO erklärt, dass Japans Eigenentwicklung von KI-Modellen über nationale Sicherheit hinausgeht. Der Fokus liegt auch auf wirtschaftlicher Unabhängigkeit und technologischem Fortschritt.",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+      "text": "Apple verbessert Siri durch Lizenzverträge mit Nachrichtenanbietern wie AP, CNN und BBC für aktuelle News-Inhalte.",
+      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
     },
     {
-      "text": "Google bringt das neue Tool Create My Widget für Android, das Nutzern ermöglicht, personalisierte Widgets für ihren Homescreen zu erstellen. Das Feature nutzt Gemini und bietet kreative Anpassungsmöglichkeiten.",
-      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
+      "text": "OpenAI verklagt Apple wegen angeblichen Diebstahls von Geschäftsgeheimnissen und Blockade von Hardware-Lieferanten.",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/"
+    },
+    {
+      "text": "IBM und Hugging Face stellen Granite Docling V2 vor: kompakte Vision-Language-Modelle für automatische Dokumentenkonvertierung.",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+    },
+    {
+      "text": "Ein End-to-End-verschlüsselter KI-Chatbot namens Bel wird in einer Research-Preview verfügbar gemacht.",
+      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
     }
   ]
 }
