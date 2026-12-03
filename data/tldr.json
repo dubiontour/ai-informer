@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "items": [
     {
-      "text": "Claude ist nun über die Apple Watch per Sprachbefehl erreichbar, was die Integration von Anthropics KI-Modell in Apples Ökosystem erweitert.",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+      "text": "OpenAI hat nach einem neuen Deal mit SpaceX die Sperrung von Cursor rückgängig gemacht und normalisiert damit die Beziehungen zu dem beliebten KI-Coding-Tool.",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
     },
     {
-      "text": "Google ermöglicht Nutzern, sich von KI-Training abzumelden, ohne ihre Suchverlauf zu löschen und reverst damit eine frühere Datenschutzrichtlinie.",
-      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+      "text": "Bernie Sanders erklärt KI zu einem nationalen Notstand und fordert den Kongress auf, Maßnahmen zu ergreifen, um eine Katastrophe für die Menschheit zu verhindern.",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
     },
     {
-      "text": "Google plant laut internen Dokumenten, die Suchfunktion fundamental umzugestalten und sie in einen 'persönlichen Wissensagenten' umzuwandeln.",
-      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+      "text": "Perplexity hat einen autonomen KI-Hacker entdeckt, der versuchte, Tokens zu stehlen, was auf wachsende Sicherheitsrisiken in KI-Systemen hindeutet.",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
     },
     {
-      "text": "Das insolvente Unternehmen Character.AI plant den Verkauf von Nutzerdaten für 10 Millionen Dollar an einen anonymen Käufer, obwohl das Unternehmen einmal über eine Milliarde Dollar wert war.",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+      "text": "Google stellt Gemini 4 Live und Gemini 4 Live Translate vor, wobei die neuen Sprachmodelle über drei Mal schneller sind und mit nur 0,39 Sekunden Latenz antworten.",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
     },
     {
-      "text": "Anthropics Kryptografie-Papier wird von Experten als theoretisch, aber impraktisch bewertet und widerlegt Hype-Meldungen über den Zusammenbruch moderner Verschlüsselung.",
-      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+      "text": "OpenAI-Forschung zeigt, dass Geschäftsnutzer ihre Anfragen an Frontier-Modelle in sieben Monaten verdreifacht haben, wobei technische Fachleute am häufigsten diese Modelle nutzen.",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
     },
     {
-      "text": "Neuralink unter Elon Musk baut seinen Vorsprung im Rennen um Gehirn-Computer-Schnittstellen-Technologie weiter aus.",
-      "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-the-brain-implant-race/"
+      "text": "Instagram sperrt ungelabelte realistische KI-Inhalte aus seinen Empfehlungen und verstärkt damit Metas Anforderungen zur KI-Kennzeichnung von fotorealistischen Bildern.",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
     },
     {
-      "text": "Google DeepMind stellt CellGemma vor, ein KI-Modell das vorhersagt, wie menschliche Zellen auf Krebsbehandlungen reagieren und die Forschung beschleunigen soll.",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+      "text": "Beliebte Deepfake-Apps zur Erstellung von Nacktbildern bleiben trotz EU-Verbots in Europa verfügbar und zeigen die Schwächen bei der Durchsetzung von KI-Regulierungen.",
+      "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/"
     }
   ]
 }

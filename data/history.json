@@ -1,5 +1,138 @@
 [
   {
+    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+    "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-03T02:10:36.000Z"
+  },
+  {
+    "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+    "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "source": "Hacker News AI",
+    "category": "Community",
+    "pubDate": "2026-12-02T21:26:00.000Z"
+  },
+  {
+    "title": "Bernie Sanders declares AI a &#8216;national emergency&#8217; and calls upon Congress to &#8216;prevent a catastrophe for humanity&#8217;",
+    "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-02T20:46:53.000Z"
+  },
+  {
+    "title": "The demand for frontier intelligence",
+    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-12-02T20:00:00.000Z"
+  },
+  {
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "link": "https://openai.com/business/customer-stories/leave-a-nest",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-12-02T20:00:00.000Z"
+  },
+  {
+    "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+    "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-02T19:38:13.000Z"
+  },
+  {
+    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-02T19:29:16.000Z"
+  },
+  {
+    "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+    "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-12-02T19:21:36.000Z"
+  },
+  {
+    "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+    "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-02T19:01:43.000Z"
+  },
+  {
+    "title": "AI adoption is an org design problem",
+    "link": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+    "source": "Hacker News AI",
+    "category": "Community",
+    "pubDate": "2026-12-02T18:22:32.000Z"
+  },
+  {
+    "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+    "link": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-02T16:53:30.000Z"
+  },
+  {
+    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+    "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-02T16:00:00.000Z"
+  },
+  {
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "link": "https://huggingface.co/blog/allenai/molmoweb2",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-12-02T15:59:23.000Z"
+  },
+  {
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-12-02T15:06:47.000Z"
+  },
+  {
+    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+    "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+    "source": "Hacker News AI",
+    "category": "Community",
+    "pubDate": "2026-12-02T14:48:05.000Z"
+  },
+  {
+    "title": "OpenAI just dropped the cost of Dots by $80 a month",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-02T14:30:00.000Z"
+  },
+  {
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-12-02T01:05:00.000Z"
+  },
+  {
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "link": "https://huggingface.co/blog/voice-code-bench",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-12-02T00:00:00.000Z"
+  },
+  {
     "title": "You can now use Claude by talking to your Apple Watch",
     "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
     "source": "TechCrunch AI",
@@ -2819,124 +2952,5 @@
     "source": "TechCrunch AI",
     "category": "News",
     "pubDate": "2026-11-03T07:20:00.000Z"
-  },
-  {
-    "title": "Here’s who is falling in line for Trump’s “Super Intelligence” loyalty test",
-    "link": "https://www.technologyreview.com/2026/11/02/1147932/heres-who-is-falling-in-line-for-trumps-super-intelligence-loyalty-test/",
-    "source": "MIT Tech Review",
-    "category": "News",
-    "pubDate": "2026-11-03T04:18:47.000Z"
-  },
-  {
-    "title": "Google takes Dreambeans to India in bid to bring AI-generated personal stories to the masses",
-    "link": "https://techcrunch.com/2026/11/02/google-takes-dreambeans-to-india-in-bid-to-bring-ai-generated-personal-stories-to-the-masses/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-03T03:30:00.000Z"
-  },
-  {
-    "title": "Apple may try to increase revenue by doing&#8230;something with third-party AI apps",
-    "link": "https://techcrunch.com/2026/11/02/apple-may-try-to-increase-revenue-by-doing-something-with-third-party-ai-apps/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-03T01:49:52.000Z"
-  },
-  {
-    "title": "Transformers Model Integration Contracts",
-    "link": "https://huggingface.co/blog/transformers-mic",
-    "source": "Hugging Face",
-    "category": "Tools",
-    "pubDate": "2026-11-03T00:00:00.000Z"
-  },
-  {
-    "title": "CWE-bench v2: More coverage, quality, and transparency",
-    "link": "https://huggingface.co/blog/cwe-bench",
-    "source": "Hugging Face",
-    "category": "Tools",
-    "pubDate": "2026-11-03T00:00:00.000Z"
-  },
-  {
-    "title": "Anthropic clamps down on Claude’s AI video game clones",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1024632/anthropic-claude-ai-video-game-clones",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-02T18:56:02.000Z"
-  },
-  {
-    "title": "Egoless Mathematics in the AI Era",
-    "link": "https://terrytao.wordpress.com/2026/11/02/egoless-mathematics-in-the-ai-era/",
-    "source": "Hacker News AI",
-    "category": "Community",
-    "pubDate": "2026-11-02T18:54:44.000Z"
-  },
-  {
-    "title": "Coming in 2027: Apple’s $1,000 home robot for FaceTime and switching on lights",
-    "link": "https://arstechnica.com/apple/2026/11/apples-roaming-home-robot-may-do-facetime-switch-lights-on-and-yell-at-your-cat/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-11-02T18:32:21.000Z"
-  },
-  {
-    "title": "Claude’s new rules against game cloning won’t stop the AI copying boom",
-    "link": "https://arstechnica.com/ai/2026/11/claudes-new-rules-against-game-cloning-wont-stop-the-ai-copying-boom/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-11-02T18:05:31.000Z"
-  },
-  {
-    "title": "OpenAI pitches data center power plants as a way to protect nearby areas",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1024604/openai-data-center-grid-protection-program",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-02T18:01:30.000Z"
-  },
-  {
-    "title": "The New York Times sues Brave web browser for AI scraping and bypassing paywalls",
-    "link": "https://www.theverge.com/tech/1024588/brave-lawsuit-ai-scraping-new-york-times",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-02T17:51:19.000Z"
-  },
-  {
-    "title": "Raising the quality of insights in agentic analytics",
-    "link": "https://www.technologyreview.com/2026/11/02/1147660/raising-the-quality-of-insights-in-agentic-analytics/",
-    "source": "MIT Tech Review",
-    "category": "News",
-    "pubDate": "2026-11-02T17:00:00.000Z"
-  },
-  {
-    "title": "Scaling Git at OpenAI",
-    "link": "https://openai.com/index/scaling-git-at-openai",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-02T15:30:00.000Z"
-  },
-  {
-    "title": "Introducing the Grid Protectors Program",
-    "link": "https://openai.com/index/grid-protectors-program",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-02T15:00:00.000Z"
-  },
-  {
-    "title": "When You Should—and Shouldn’t—Use AI to Search the Web",
-    "link": "https://www.wired.com/story/when-you-should-and-shouldnt-use-ai-to-search-the-web/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-02T12:00:00.000Z"
-  },
-  {
-    "title": "Hundreds of Mundane AI Apps Are Hiding Sexually Abusive Deepfake Features",
-    "link": "https://www.wired.com/story/hundreds-of-mundane-ai-apps-are-hiding-abusive-deepfake-features/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-02T10:00:00.000Z"
-  },
-  {
-    "title": "The agentic web is here",
-    "link": "https://www.technologyreview.com/2026/11/02/1147846/the-agentic-web-is-here/",
-    "source": "MIT Tech Review",
-    "category": "News",
-    "pubDate": "2026-11-02T09:35:19.000Z"
   }
 ]
