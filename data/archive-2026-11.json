@@ -1,5 +1,124 @@
 [
   {
+    "title": "The biggest modding site in PC gaming is taking a stance on AI",
+    "link": "https://www.theverge.com/games/1026085/nexus-mods-ai-disclosures",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-04T00:42:10.000Z"
+  },
+  {
+    "title": "Please stop asking me when the AI bubble will pop",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1025826/ai-bubble-pimco-apollo-bonds",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-03T23:37:45.000Z"
+  },
+  {
+    "title": "Anthropic is working on a system to prove AI models&#8217; identity",
+    "link": "https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-03T22:41:03.000Z"
+  },
+  {
+    "title": "Data centers are turning to old jet engines as the wait for power grows",
+    "link": "https://techcrunch.com/2026/11/03/data-centers-are-turning-to-old-jet-engines-as-the-wait-for-power-grows/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-03T22:19:53.000Z"
+  },
+  {
+    "title": "Ted Schlein&#8217;s Ballistic Ventures seeks $490M for new funds amid AI-driven cybersecurity boom",
+    "link": "https://techcrunch.com/2026/11/03/ted-schleins-ballistic-ventures-seeks-490m-for-new-funds-amid-ai-driven-cybersecurity-boom/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-03T21:43:08.000Z"
+  },
+  {
+    "title": "Ukraine’s drone strikes spur hasty Russian plans for underground data centers",
+    "link": "https://arstechnica.com/ai/2026/11/russia-looks-to-hide-data-centers-underground-as-ukrainian-drones-strike-back/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-03T20:39:55.000Z"
+  },
+  {
+    "title": "Google will let schools skip AI tools, but they have to give up search, too",
+    "link": "https://arstechnica.com/ai/2026/11/google-will-let-schools-skip-ai-tools-but-they-have-to-give-up-search-too/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-03T17:54:43.000Z"
+  },
+  {
+    "title": "StateBench: Testing how language models track state changes over long documents",
+    "link": "https://huggingface.co/blog/allenai/statebench",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-11-03T17:15:21.000Z"
+  },
+  {
+    "title": "Agentic cheminformatics with Google Antigravity",
+    "link": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+    "source": "Google DeepMind",
+    "category": "Research",
+    "pubDate": "2026-11-03T17:01:49.000Z"
+  },
+  {
+    "title": "Palette: teaching a small model to build decks in your design language",
+    "link": "https://huggingface.co/blog/ibm-research/palette-deck-building",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-11-03T16:35:36.000Z"
+  },
+  {
+    "title": "Here’s Why You Shouldn’t Use AI to Vote",
+    "link": "https://www.wired.com/story/heres-why-you-shouldnt-use-ai-to-vote/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-03T14:45:08.000Z"
+  },
+  {
+    "title": "Accelerating engineering for the physical world",
+    "link": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-11-03T12:00:00.000Z"
+  },
+  {
+    "title": "‘Our Risk, Their Reward’: Zohran Mamdani on AI and Data Centers",
+    "link": "https://www.wired.com/story/the-big-interview-podcast-nyc-mayor-zohran-mamdani/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-03T11:00:00.000Z"
+  },
+  {
+    "title": "How “reverse game theory” could keep AI agents in check",
+    "link": "https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-11-03T10:43:41.000Z"
+  },
+  {
+    "title": "Heimstaden is changing residential real estate management with AI",
+    "link": "https://openai.com/index/heimstaden",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-11-03T08:00:00.000Z"
+  },
+  {
+    "title": "How Cisco defends at machine speed with OpenAI",
+    "link": "https://openai.com/index/cisco-cyber",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-11-03T08:00:00.000Z"
+  },
+  {
+    "title": "Apple Watch&#8217;s AI features for rewinding and recapping conversations begin beta testing",
+    "link": "https://techcrunch.com/2026/11/02/apple-watchs-ai-features-for-rewinding-and-recapping-conversations-begin-beta-testing/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-03T07:20:00.000Z"
+  },
+  {
     "title": "Here’s who is falling in line for Trump’s “Super Intelligence” loyalty test",
     "link": "https://www.technologyreview.com/2026/11/02/1147932/heres-who-is-falling-in-line-for-trumps-super-intelligence-loyalty-test/",
     "source": "MIT Tech Review",

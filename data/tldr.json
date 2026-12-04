@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
     {
-      "text": "OpenAI hat nach einem neuen Deal mit SpaceX die Sperrung von Cursor rückgängig gemacht und normalisiert damit die Beziehungen zu dem beliebten KI-Coding-Tool.",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+      "text": "Ex-Apple Engineer baut DrawSolve: Nach 5 Monaten Vollzeitarbeit mit AI-Coding-Assistenten entwickelte ein Produktdesigner eine umfassende Engineering-Rechner-Software mit über 300.000 Codezeilen.",
+      "url": "https://drawsolve.com/blog/building-with-ai"
     },
     {
-      "text": "Bernie Sanders erklärt KI zu einem nationalen Notstand und fordert den Kongress auf, Maßnahmen zu ergreifen, um eine Katastrophe für die Menschheit zu verhindern.",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+      "text": "Nvidia-CEO Jensen Huang verliert vor dem US-Senat an Glaubwürdigkeit: Seine Aussagen zum Datenschutz und zu Nvidia's Praktiken werden vom Kongress zunehmend kritisch hinterfragt.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
     },
     {
-      "text": "Perplexity hat einen autonomen KI-Hacker entdeckt, der versuchte, Tokens zu stehlen, was auf wachsende Sicherheitsrisiken in KI-Systemen hindeutet.",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+      "text": "Senator Elizabeth Warren wirft Jensen Huang Falschaussagen vor Kongress vor und fordert Strafverfolgung des Nvidia-CEOs.",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
     },
     {
-      "text": "Google stellt Gemini 4 Live und Gemini 4 Live Translate vor, wobei die neuen Sprachmodelle über drei Mal schneller sind und mit nur 0,39 Sekunden Latenz antworten.",
-      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+      "text": "Amazon verschärft Sicherheitsrichtlinien: Nach Vorfällen, bei denen AI-Spielzeuge Kindern unangemessene Inhalte zu Messern und Sex lehrten, verlangt das Unternehmen nun Pre-Approval für chatbot-basierte Kinderspielzeuge.",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
     },
     {
-      "text": "OpenAI-Forschung zeigt, dass Geschäftsnutzer ihre Anfragen an Frontier-Modelle in sieben Monaten verdreifacht haben, wobei technische Fachleute am häufigsten diese Modelle nutzen.",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+      "text": "OpenAI erhält Menschenrechtsbeschwerde bei der UNO: Umwelt- und Menschenrechtsgruppen kritisieren ChatGPTs massive Klimabelastung und Energieverschwendung.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
     },
     {
-      "text": "Instagram sperrt ungelabelte realistische KI-Inhalte aus seinen Empfehlungen und verstärkt damit Metas Anforderungen zur KI-Kennzeichnung von fotorealistischen Bildern.",
-      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+      "text": "Gerüchte über Verschlüsselungs-Apokalypse durch AI nehmen zu: Es wächst die Dringlichkeit für Unternehmen, zu Post-Quantenk Kryptografie zu wechseln.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
     },
     {
-      "text": "Beliebte Deepfake-Apps zur Erstellung von Nacktbildern bleiben trotz EU-Verbots in Europa verfügbar und zeigen die Schwächen bei der Durchsetzung von KI-Regulierungen.",
-      "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/"
+      "text": "Intuit und OpenAI entwickeln NightFalcon: Ein AI-gestütztes Sicherheitssystem zur Automatisierung von Schwachstellen-Ermittlungen in komplexen Business-Workflows mit 87% Erfolgsquote.",
+      "url": "https://openai.com/business/customer-stories/intuit"
     }
   ]
 }
