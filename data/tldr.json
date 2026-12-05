@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "items": [
     {
-      "text": "Ex-Apple Engineer baut DrawSolve: Nach 5 Monaten Vollzeitarbeit mit AI-Coding-Assistenten entwickelte ein Produktdesigner eine umfassende Engineering-Rechner-Software mit über 300.000 Codezeilen.",
-      "url": "https://drawsolve.com/blog/building-with-ai"
+      "text": "OpenAI's annualisierte Einnahmen liegen Berichten zufolge bei etwa 50 Milliarden Dollar und zeigen das massive Wachstum des KI-Unternehmens.",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
     },
     {
-      "text": "Nvidia-CEO Jensen Huang verliert vor dem US-Senat an Glaubwürdigkeit: Seine Aussagen zum Datenschutz und zu Nvidia's Praktiken werden vom Kongress zunehmend kritisch hinterfragt.",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+      "text": "TSMC investiert zusätzliche 100 Milliarden Dollar in die Arizona-Fabrik, um die gestiegene globale Nachfrage nach KI-Chips zu bedienen.",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
     },
     {
-      "text": "Senator Elizabeth Warren wirft Jensen Huang Falschaussagen vor Kongress vor und fordert Strafverfolgung des Nvidia-CEOs.",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+      "text": "In einer SEC-Anmeldung kritisiert Nvidia-CEO Huang seine eigenen Führungskräfte, während Ermittlungen gegen ihn weiterlaufen.",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
     },
     {
-      "text": "Amazon verschärft Sicherheitsrichtlinien: Nach Vorfällen, bei denen AI-Spielzeuge Kindern unangemessene Inhalte zu Messern und Sex lehrten, verlangt das Unternehmen nun Pre-Approval für chatbot-basierte Kinderspielzeuge.",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+      "text": "Das Robotik-Startup Foundation Future Industries gerät nach Entlassung eines Mitgründers und ausbleibenden Gehaltszahlungen in existenzielle Schwierigkeiten.",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
     },
     {
-      "text": "OpenAI erhält Menschenrechtsbeschwerde bei der UNO: Umwelt- und Menschenrechtsgruppen kritisieren ChatGPTs massive Klimabelastung und Energieverschwendung.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+      "text": "DoorDash wurde von Hackern mit automatisierten KI-Tools angegriffen, wobei Nutzerdaten wie Adressen und Telefonnummern exponiert wurden.",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
     },
     {
-      "text": "Gerüchte über Verschlüsselungs-Apokalypse durch AI nehmen zu: Es wächst die Dringlichkeit für Unternehmen, zu Post-Quantenk Kryptografie zu wechseln.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
+      "text": "Neue KI-Videowerkzeuge wie Higgsfield und World Labs' Atlas ermöglichen es, die Realität neu zu rahmen, was es zunehmend schwieriger macht, echte Videos zu authentifizieren.",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
     },
     {
-      "text": "Intuit und OpenAI entwickeln NightFalcon: Ein AI-gestütztes Sicherheitssystem zur Automatisierung von Schwachstellen-Ermittlungen in komplexen Business-Workflows mit 87% Erfolgsquote.",
-      "url": "https://openai.com/business/customer-stories/intuit"
+      "text": "OpenAI kündet eine neue Partnerschaft mit Kalifornien an, um KI-Tools für staatliche und lokale Behörden bereitzustellen und administrative Aufgaben zu beschleunigen.",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
     }
   ]
 }
