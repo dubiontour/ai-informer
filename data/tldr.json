@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "items": [
     {
-      "text": "OpenAI's annualisierte Einnahmen liegen Berichten zufolge bei etwa 50 Milliarden Dollar und zeigen das massive Wachstum des KI-Unternehmens.",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+      "text": "Tidal positioniert sich als Schutzraum vor AI-generierten Musikinhalten und grenzt sich bewusst von vollständig KI-produzierten Tracks ab. Das Streaming-Unternehmen folgt damit einem Trend, den auch YouTube und andere Plattformen durch Einschränkungen bei Auszahlungen für reine AI-Musik vorantreiben.",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
     },
     {
-      "text": "TSMC investiert zusätzliche 100 Milliarden Dollar in die Arizona-Fabrik, um die gestiegene globale Nachfrage nach KI-Chips zu bedienen.",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+      "text": "YouTube kündigt an, vollständig KI-generierte Musikstücke von Einnahmen aus Abos auszuschließen. Dies markiert einen wichtigen Schritt der Plattform zur Kontrolle von AI-Inhalten und zum Schutz menschlicher Künstler.",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
     },
     {
-      "text": "In einer SEC-Anmeldung kritisiert Nvidia-CEO Huang seine eigenen Führungskräfte, während Ermittlungen gegen ihn weiterlaufen.",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+      "text": "OpenAI und Anthropic haben Schwachstellen in der Internet-Kryptografie entdeckt und unterstützen die Forderung der US-Regierung zur schnelleren Einführung von Post-Quanten-Kryptografie. Die Forscher betonen, dass es sich nicht um eine unmittelbare Bedrohung handelt.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
     },
     {
-      "text": "Das Robotik-Startup Foundation Future Industries gerät nach Entlassung eines Mitgründers und ausbleibenden Gehaltszahlungen in existenzielle Schwierigkeiten.",
+      "text": "Die kryptografischen Schwachstellen, die OpenAI und Anthropic während Tests entdeckten, bestehen bereits in der zugrundeliegenden Mathematik und werden von den neuen NIST-Standards nicht beeinflusst. Die Unternehmen haben die Regierung umgehend informiert.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "text": "Odyssey-CEO Oliver Cameron diskutiert die Fortschritte bei World Models für humanoide Roboter und autonome Systeme. Er sagt, dass Roboter-Lösungen schneller als erwartet verfügbar sein könnten.",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+    },
+    {
+      "text": "Das Robotik-Startup Foundation Future Industries gerät in ernsthafte Probleme: Verpasste Lohnzahlungen und ein Streit mit dem CEO führten zur Entlassung des Co-Gründers. Ein Klage wirft dem CEO betrügerisches Verhalten vor.",
       "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
     },
     {
-      "text": "DoorDash wurde von Hackern mit automatisierten KI-Tools angegriffen, wobei Nutzerdaten wie Adressen und Telefonnummern exponiert wurden.",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
-    },
-    {
-      "text": "Neue KI-Videowerkzeuge wie Higgsfield und World Labs' Atlas ermöglichen es, die Realität neu zu rahmen, was es zunehmend schwieriger macht, echte Videos zu authentifizieren.",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
-    },
-    {
-      "text": "OpenAI kündet eine neue Partnerschaft mit Kalifornien an, um KI-Tools für staatliche und lokale Behörden bereitzustellen und administrative Aufgaben zu beschleunigen.",
+      "text": "OpenAI kündet eine Partnerschaft mit dem US-Bundesstaat Kalifornien an, um KI-Tools für staatliche und lokale Behörden bereitzustellen. Dies soll administrative Aufgaben vereinfachen und bessere Dienstleistungen für Bürger ermöglichen.",
       "url": "https://openai.com/index/expanding-ai-access-california-government"
     }
   ]

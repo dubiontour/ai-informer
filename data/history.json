@@ -1,10 +1,66 @@
 [
   {
+    "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+    "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-06T12:00:00.000Z"
+  },
+  {
+    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-05T22:46:47.000Z"
+  },
+  {
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-05T20:22:40.000Z"
+  },
+  {
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-05T19:49:32.000Z"
+  },
+  {
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-05T18:51:03.000Z"
+  },
+  {
+    "title": "Jensen Huang does not recall",
+    "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-05T16:45:11.000Z"
+  },
+  {
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-05T15:00:00.000Z"
+  },
+  {
     "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
     "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
     "source": "Wired AI",
     "category": "News",
     "pubDate": "2026-12-05T13:00:00.000Z"
+  },
+  {
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-12-05T09:00:00.000Z"
   },
   {
     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -2777,159 +2833,5 @@
     "source": "Wired AI",
     "category": "News",
     "pubDate": "2026-11-06T16:00:00.000Z"
-  },
-  {
-    "title": "ToyBlocks: A controlled world for robot learning and evaluation",
-    "link": "https://huggingface.co/blog/allenai/toyblocks",
-    "source": "Hugging Face",
-    "category": "Tools",
-    "pubDate": "2026-11-06T14:00:48.000Z"
-  },
-  {
-    "title": "Protesters break into Microsoft data center site in Amsterdam",
-    "link": "https://www.theverge.com/news/1028549/protesters-microsoft-data-center-site-amsterdam",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-06T11:55:19.000Z"
-  },
-  {
-    "title": "I watched a humanoid robot clean my apartment. It felt like a taste of the future.",
-    "link": "https://www.technologyreview.com/2026/11/06/1148090/i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a-taste-of-the-future/",
-    "source": "MIT Tech Review",
-    "category": "News",
-    "pubDate": "2026-11-06T10:00:00.000Z"
-  },
-  {
-    "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-    "link": "https://openai.com/index/partnering-with-hacktron",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-06T08:00:00.000Z"
-  },
-  {
-    "title": "App Store 2026 in numbers: AI, pricing, abandoned apps",
-    "link": "https://obelisk.club/research/app-store-2026",
-    "source": "Hacker News AI",
-    "category": "Community",
-    "pubDate": "2026-11-06T07:59:19.000Z"
-  },
-  {
-    "title": "Palo Alto Networks in talks to buy AI agent security startup Clutch for $500M",
-    "link": "https://techcrunch.com/2026/11/05/palo-alto-networks-in-talks-to-buy-ai-agent-security-startup-clutch-for-500m/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-06T06:28:32.000Z"
-  },
-  {
-    "title": "OpenAI is stepping back from NDAs for data center projects",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1028454/openai-data-center-nda",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-06T00:37:56.000Z"
-  },
-  {
-    "title": "Airbnb is working on an AI travel agent",
-    "link": "https://www.theverge.com/tech/1028412/airbnb-ai-travel-agent-q3-2026-earnings",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-06T00:06:12.000Z"
-  },
-  {
-    "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
-    "link": "https://huggingface.co/blog/open-asr-leaderboard-liva",
-    "source": "Hugging Face",
-    "category": "Tools",
-    "pubDate": "2026-11-06T00:00:00.000Z"
-  },
-  {
-    "title": "Measuring how AI agents handle everyday wet-lab science",
-    "link": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-06T00:00:00.000Z"
-  },
-  {
-    "title": "Cuban: Facebook knowingly runs AI deepfake scam ads; docs say $16B fraud revenue",
-    "link": "https://finance.yahoo.com/technology/ai/articles/mark-cuban-says-facebook-knowingly-213000020.html",
-    "source": "Hacker News AI",
-    "category": "Community",
-    "pubDate": "2026-11-05T23:09:57.000Z"
-  },
-  {
-    "title": "Airbnb says it&#8217;s launching an AI travel agent in the first half of 2027",
-    "link": "https://techcrunch.com/2026/11/05/airbnb-says-its-launching-an-ai-travel-agent-in-the-first-half-of-2027/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-05T22:40:55.000Z"
-  },
-  {
-    "title": "Google: Schools can keep search while skipping Gemini, but AI search is non-negotiable",
-    "link": "https://arstechnica.com/ai/2026/11/google-schools-can-keep-search-while-skipping-gemini-but-ai-search-is-non-negotiable/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-11-05T21:40:36.000Z"
-  },
-  {
-    "title": "Lawsuit: Man introduced his wife to ChatGPT. She used it to plan his murder.",
-    "link": "https://arstechnica.com/tech-policy/2026/11/lawsuit-man-introduced-his-wife-to-chatgpt-she-used-it-to-plan-his-murder/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-11-05T21:39:40.000Z"
-  },
-  {
-    "title": "Ads in Chatbots Have Arrived. Here’s What’s Working—and What’s Not",
-    "link": "https://www.wired.com/story/ads-in-chatbots-have-arrived-heres-whats-working-and-whats-not/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-05T21:37:18.000Z"
-  },
-  {
-    "title": "Cult.fit builds operational muscle with Codex",
-    "link": "https://openai.com/index/cultfit-builds-with-codex",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-05T20:00:00.000Z"
-  },
-  {
-    "title": "Meta says US users can now video chat with their Muse AI avatar",
-    "link": "https://techcrunch.com/2026/11/05/meta-says-us-users-can-now-video-chat-with-their-muse-ai-avatar/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-05T19:48:28.000Z"
-  },
-  {
-    "title": "New NVIDIA Cosmos 3 Open Models for Interactive World Simulation",
-    "link": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
-    "source": "Hugging Face",
-    "category": "Tools",
-    "pubDate": "2026-11-05T19:35:16.000Z"
-  },
-  {
-    "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-    "link": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-    "source": "Google DeepMind",
-    "category": "Research",
-    "pubDate": "2026-11-05T17:05:16.000Z"
-  },
-  {
-    "title": "Australian universities are creating AI-native graduates",
-    "link": "https://openai.com/index/australian-universities-ai-native-graduates",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-05T17:00:00.000Z"
-  },
-  {
-    "title": "Reddit Founder Says Building Social Media Apps Is ‘Not Cool Anymore’",
-    "link": "https://www.wired.com/story/wired-world-fair-2026-alexis-ohanian/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-05T16:26:57.000Z"
-  },
-  {
-    "title": "Exclusive: Aina’s Smart Ring Wants to Be a Remote Control for Your AI Agent",
-    "link": "https://www.wired.com/story/aina-smart-ring/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-05T14:00:00.000Z"
   }
 ]
