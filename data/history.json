@@ -1,5 +1,68 @@
 [
   {
+    "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+    "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-07T15:47:33.000Z"
+  },
+  {
+    "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+    "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-12-07T14:27:44.000Z"
+  },
+  {
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-07T14:09:15.000Z"
+  },
+  {
+    "title": "Cohere updates its open-source transcription model, launches a nano version",
+    "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-07T14:00:00.000Z"
+  },
+  {
+    "title": "Welcome to the age of AI paranoia",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-07T12:30:00.000Z"
+  },
+  {
+    "title": "OpenAI&#8217;s chief scientist: “We must establish a stopping point”",
+    "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-12-07T11:21:08.000Z"
+  },
+  {
+    "title": "Harness Adapters for All, Now!",
+    "link": "https://huggingface.co/blog/harness-adapters-for-all",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-12-07T00:00:00.000Z"
+  },
+  {
+    "title": "Apple could build an App Store for AI agents",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-06T19:11:59.000Z"
+  },
+  {
+    "title": "YouTube is demonetizing AI music",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-06T16:21:15.000Z"
+  },
+  {
     "title": "Tidal Is Building a Safe Haven From AI Music Slop",
     "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
     "source": "Wired AI",
@@ -2728,110 +2791,5 @@
     "source": "TechCrunch AI",
     "category": "News",
     "pubDate": "2026-11-07T21:17:08.000Z"
-  },
-  {
-    "title": "NYT Cooking’s AI assistant saved my weeknight chicken, but almost ruined my cake",
-    "link": "https://www.theverge.com/tech/1029489/nyt-cooking-ai-assistant-review",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-07T15:50:00.000Z"
-  },
-  {
-    "title": "The US let Nvidia sell chips to an empty office in China",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1029483/nvidia-ai-chips-china-blacklist-government",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-07T15:43:45.000Z"
-  },
-  {
-    "title": "AI broke the cybersecurity world. What’s next?",
-    "link": "https://www.theverge.com/podcast/1029038/ai-cybersecurity-hackers-data-breach-dark-age-alex-stamos",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-07T15:00:00.000Z"
-  },
-  {
-    "title": "Apps for Caregivers Get a Dose of AI, but That Might Not Be Enough",
-    "link": "https://www.wired.com/story/apps-for-caregivers-get-a-dose-of-ai-but-that-might-not-be-enough/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-07T11:00:00.000Z"
-  },
-  {
-    "title": "Crusoe sells troubled Wyoming data center project to Google",
-    "link": "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-07T01:40:28.000Z"
-  },
-  {
-    "title": "OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-06T23:46:18.000Z"
-  },
-  {
-    "title": "China reportedly recruited AI exec to spy on Jensen Huang",
-    "link": "https://www.theverge.com/tech/1029338/nvidia-ceo-jensen-huang-china-spy",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-06T23:00:44.000Z"
-  },
-  {
-    "title": "OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation",
-    "link": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-06T22:53:46.000Z"
-  },
-  {
-    "title": "AI is dramatically accelerating AI research",
-    "link": "https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai",
-    "source": "Hacker News AI",
-    "category": "Community",
-    "pubDate": "2026-11-06T20:27:23.000Z"
-  },
-  {
-    "title": "All the latest updates on AI data centers",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/902546/data-centers-ai-energy-power-grids-controversy",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-06T20:02:22.000Z"
-  },
-  {
-    "title": "Hundreds of Artex AI hacking tools found publicly exposed to the web",
-    "link": "https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-06T18:44:38.000Z"
-  },
-  {
-    "title": "Free Chinese AI Models Are Getting Scary Good at Hacking",
-    "link": "https://www.wired.com/story/free-chinese-ai-models-are-getting-scary-good-at-hacking/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-06T18:43:43.000Z"
-  },
-  {
-    "title": "“Does Meta think we can’t read?” Meta abandons sketchy commercial terms update.",
-    "link": "https://arstechnica.com/tech-policy/2026/11/does-meta-think-we-cant-read-meta-abandons-sketchy-commercial-terms-update/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-11-06T17:43:02.000Z"
-  },
-  {
-    "title": "Could potential AI clones of GTA VI force a quicker official port?",
-    "link": "https://arstechnica.com/gaming/2026/11/could-potential-ai-clones-of-gta-vi-force-a-quicker-official-port/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-11-06T16:19:12.000Z"
-  },
-  {
-    "title": "AI Companies Really, Really Want to Buy Your Work Files and Emails",
-    "link": "https://www.wired.com/story/ai-companies-really-really-want-to-buy-your-work-files-and-emails/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-06T16:00:00.000Z"
   }
 ]

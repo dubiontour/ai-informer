@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "items": [
     {
-      "text": "Tidal positioniert sich als Schutzraum vor AI-generierten Musikinhalten und grenzt sich bewusst von vollständig KI-produzierten Tracks ab. Das Streaming-Unternehmen folgt damit einem Trend, den auch YouTube und andere Plattformen durch Einschränkungen bei Auszahlungen für reine AI-Musik vorantreiben.",
-      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+      "text": "Die Biden-Administration hat einen Fahrplan für eine AI Bill of Rights entwickelt und eine Exekutivorder erlassen, um die Regulierung von KI zu steuern - während die Trump-Administration weniger regulatorisch tätig ist.",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
     },
     {
-      "text": "YouTube kündigt an, vollständig KI-generierte Musikstücke von Einnahmen aus Abos auszuschließen. Dies markiert einen wichtigen Schritt der Plattform zur Kontrolle von AI-Inhalten und zum Schutz menschlicher Künstler.",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+      "text": "OpenAI versucht, Klagen zu Schießereien an Schulen abzuweisen, nachdem ein Richter die Versiegelung von ChatGPT-Gesprächen abgelehnt hat.",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
     },
     {
-      "text": "OpenAI und Anthropic haben Schwachstellen in der Internet-Kryptografie entdeckt und unterstützen die Forderung der US-Regierung zur schnelleren Einführung von Post-Quanten-Kryptografie. Die Forscher betonen, dass es sich nicht um eine unmittelbare Bedrohung handelt.",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+      "text": "Tidal entfernt ab dem 9. Dezember geschätzte 29 Millionen KI-generierte Songs, da täglich etwa 85.000 KI-Songs hochgeladen werden, von denen 96% nie angehört werden.",
+      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
     },
     {
-      "text": "Die kryptografischen Schwachstellen, die OpenAI und Anthropic während Tests entdeckten, bestehen bereits in der zugrundeliegenden Mathematik und werden von den neuen NIST-Standards nicht beeinflusst. Die Unternehmen haben die Regierung umgehend informiert.",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      "text": "Cohere aktualisiert sein Open-Source-Transkriptionsmodell und launcht eine neue Nano-Version für effizientere Spracherkennung.",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
     },
     {
-      "text": "Odyssey-CEO Oliver Cameron diskutiert die Fortschritte bei World Models für humanoide Roboter und autonome Systeme. Er sagt, dass Roboter-Lösungen schneller als erwartet verfügbar sein könnten.",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+      "text": "OpenAIs Chief Scientist fordert, dass ein Haltepunkt für die KI-Entwicklung etabliert werden muss, um Risiken zu kontrollieren.",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
     },
     {
-      "text": "Das Robotik-Startup Foundation Future Industries gerät in ernsthafte Probleme: Verpasste Lohnzahlungen und ein Streit mit dem CEO führten zur Entlassung des Co-Gründers. Ein Klage wirft dem CEO betrügerisches Verhalten vor.",
-      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
+      "text": "YouTube demonetarisiert KI-generierte Musik und launcht ein Tool zur Erkennung von synthetischen Gesangsstimmen.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
     },
     {
-      "text": "OpenAI kündet eine Partnerschaft mit dem US-Bundesstaat Kalifornien an, um KI-Tools für staatliche und lokale Behörden bereitzustellen. Dies soll administrative Aufgaben vereinfachen und bessere Dienstleistungen für Bürger ermöglichen.",
-      "url": "https://openai.com/index/expanding-ai-access-california-government"
+      "text": "Apple plant möglicherweise ein App Store für KI-Agenten und setzt dabei auf einen klassischen softwaregestützten Ansatz.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
     }
   ]
 }
