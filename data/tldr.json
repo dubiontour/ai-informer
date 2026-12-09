@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "items": [
     {
-      "text": "Nothing präsentiert mit dem Ear Note für 199 Dollar seine erste AI-Produktivitätslösung – Ohrhörer mit integrierter Notznotiz- und Meeting-Recording-Funktion.",
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/"
+      "text": "Google startet AI-Agent-'Minis' für spezialisierte Aufgaben, während Meta's Muse in Messenger integriert wird. Beide Unternehmen erweitern ihre KI-Assistenten für Alltagsanwendungen.",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
     },
     {
-      "text": "Nori startet einen neuen AI-Agenten, der Familien im Alltag unterstützt und hilft, tägliche Aufgaben und Anforderungen besser zu bewältigen.",
-      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+      "text": "ChatGPT ist erneut Apples meistgeladene kostenlose iPhone-App in den USA. Die Anwendung dominiert weiterhin den App-Store.",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
     },
     {
-      "text": "Die New York Times verklagt Elon Musks SpaceX wegen Urheberrechtsverletzungen durch Groks AI-Training – eine weitere Klage nach denen gegen OpenAI, Microsoft und Perplexity.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+      "text": "Google rollt seinen Gemini AI-Agent für Arbeit aus, der auf Unternehmensdaten zugreifen kann. Nutzer können auch spezialisierte 'Mini'-Agenten für einzelne Aufgaben erstellen.",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
     },
     {
-      "text": "OpenAIs Chief Scientist warnt: Wir müssen einen Haltepunkt bei der KI-Entwicklung etablieren und die unkontrollierte Skalierung überdenken.",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+      "text": "Der Übergang zu Post-Quanten-Kryptographie ist dringend erforderlich, aber komplex und verwirrend. Fachleute debattieren über die optimale Implementierungsgeschwindigkeit.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
     },
     {
-      "text": "Nvidia erfährt von Journalisten statt von offiziellen Kanälen über illegale Chip-Diversionen – ein wiederholtes Problem bei der Kontrolle von GPU-Ausfuhren.",
-      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"
+      "text": "Ein Ex-Gründer sammelt 41 Millionen Dollar für 'Vibe Coding'-Tools in Unternehmen. Das Startup bringt innovative Code-Generierung für Business-Anwendungen.",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
     },
     {
-      "text": "Ein ehemaliger Anthropic-Forscher möchte KIs fehlerhafte Sicherheitstests überarbeiten und etablierte Standards für die AI-Sicherheitsprüfung verbessern.",
-      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/"
+      "text": "Malware, die vom Iran für Angriffe auf US-Wasserbehörden verwendet wurde, war einfach strukturiert und wahrscheinlich KI-generiert. Experten warnen vor dieser neuen Bedrohungskategorie.",
+      "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/"
     },
     {
-      "text": "Paradox Interactive gesteht nach Fan-Kritik: AI half beim Schreiben der DLC-Inhalte von Crusader Kings 3, die Standards nicht erfüllten und nicht transparent gekennzeichnet wurden.",
-      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/"
+      "text": "Amazon testet Lieferroboter in Texas erneut nach vier Jahren Pause. Die vierbeinigen Roboter können Treppen steigen und arbeiten unter menschlicher Aufsicht.",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/"
     }
   ]
 }

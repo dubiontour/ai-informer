@@ -1,5 +1,96 @@
 [
   {
+    "title": "Claude Code is accidentally exposing secrets all over GitHub",
+    "link": "https://arstechnica.com/ai/2026/11/claude-code-settings-files-expose-thousands-of-secrets-on-github/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-09T17:24:26.000Z"
+  },
+  {
+    "title": "Nancy Pelosi’s replacement is ready to regulate AI",
+    "link": "https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-11-09T17:05:43.000Z"
+  },
+  {
+    "title": "Nvidia CEO&#039;s affair becomes a national security problem",
+    "link": "https://arstechnica.com/tech-policy/2026/11/ceo-jensen-huang-admits-affair-as-nvidia-probes-possible-chinese-espionage/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-09T15:23:20.000Z"
+  },
+  {
+    "title": "Nemotron-Personas-Finance-Japan: A Synthetic Dataset Capturing Japan's Demographics and Financial Context",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-11-09T15:05:57.000Z"
+  },
+  {
+    "title": "Innovating with AI in the special chemicals industry",
+    "link": "https://www.technologyreview.com/2026/11/09/1147654/innovating-with-ai-in-the-special-chemicals-industry/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-11-09T13:00:00.000Z"
+  },
+  {
+    "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
+    "link": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-11-09T12:34:29.000Z"
+  },
+  {
+    "title": "Authors Can Defend Against AI Allegations With ‘Paper Trail’ Tools. Is It Enough?",
+    "link": "https://www.wired.com/story/authors-can-defend-against-ai-allegations-with-paper-trail-tools/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-09T11:00:00.000Z"
+  },
+  {
+    "title": "Bikers and Bug-Lovers Join Forces to Fight a New Google Data Center",
+    "link": "https://www.wired.com/story/bug-activists-and-biker-gang-members-are-teaming-up-to-protest-data-centers/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-09T08:00:00.000Z"
+  },
+  {
+    "title": "Is Jensen Huang’s job on the line? Yale’s Jeffrey Sonnenfeld estimates it’s “about a 50-50”",
+    "link": "https://techcrunch.com/2026/11/08/is-jensen-huangs-job-on-the-line-yales-jeffrey-sonnenfeld-estimates-its-about-a-50-50/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-09T05:26:29.000Z"
+  },
+  {
+    "title": "Here’s the full text of Jensen Huang’s memo to Nvidia",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-08T22:54:50.000Z"
+  },
+  {
+    "title": "Nvidia will investigate CEO Jensen Huang’s relationship with possible Chinese spy",
+    "link": "https://techcrunch.com/2026/11/08/nvidia-says-its-investigating-ceo-jensen-huangs-relationship-with-possible-chinese-spy/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-08T21:00:11.000Z"
+  },
+  {
+    "title": "Nvidia is investigating Jensen Huang’s relationship with an alleged Chinese spy",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1029562/nvidia-investigating-jensen-huang-relationship-chinese-spy",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-08T20:22:39.000Z"
+  },
+  {
+    "title": "Apple is racing to make Siri more agentic",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-08T19:18:19.000Z"
+  },
+  {
     "title": "I Used NYT Cooking’s New AI-Powered Recipe Modifier, and It’s Actually Pretty Good",
     "link": "https://www.wired.com/story/nyt-cooking-new-ai-powered-recipe-modifier-is-pretty-good/",
     "source": "Wired AI",
