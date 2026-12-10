@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "items": [
     {
-      "text": "Google startet AI-Agent-'Minis' für spezialisierte Aufgaben, während Meta's Muse in Messenger integriert wird. Beide Unternehmen erweitern ihre KI-Assistenten für Alltagsanwendungen.",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+      "text": "Amazon plant für 2027 mobile KI-Gadgets mit agentengesteuerten Funktionen. SVP Panos Panay deutet auf Smart Glasses und verschiedene Formfaktoren an, lehnt aber Smartphone-Bestätigung ab.",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
     },
     {
-      "text": "ChatGPT ist erneut Apples meistgeladene kostenlose iPhone-App in den USA. Die Anwendung dominiert weiterhin den App-Store.",
-      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+      "text": "Google startet zwei neue Gemini-Transkriptionsmodelle direkt in der App mit Unterstützung für bis zu acht Stunden Audio-Transkription.",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
     },
     {
-      "text": "Google rollt seinen Gemini AI-Agent für Arbeit aus, der auf Unternehmensdaten zugreifen kann. Nutzer können auch spezialisierte 'Mini'-Agenten für einzelne Aufgaben erstellen.",
-      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+      "text": "Gemini 4 für Notebook verspricht 93% weniger Halluzinationen und schnellere, genauere Antworten für Google-AI-Abonnenten.",
+      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
     },
     {
-      "text": "Der Übergang zu Post-Quanten-Kryptographie ist dringend erforderlich, aber komplex und verwirrend. Fachleute debattieren über die optimale Implementierungsgeschwindigkeit.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
+      "text": "Gemini in Chrome kann gespeicherte KI-Fähigkeiten nun automatisch anwenden und verbessert die Benutzerproduktivität.",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
     },
     {
-      "text": "Ein Ex-Gründer sammelt 41 Millionen Dollar für 'Vibe Coding'-Tools in Unternehmen. Das Startup bringt innovative Code-Generierung für Business-Anwendungen.",
-      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+      "text": "Zwei überparteiliche US-Hausbills mit bis zu $10M Tagesgeldstrafen und $10K Nutzergeldern zielen auf Open-Weight-KI-Modelle ab.",
+      "url": "https://twitter.com/superalesha/status/2130956967006908910"
     },
     {
-      "text": "Malware, die vom Iran für Angriffe auf US-Wasserbehörden verwendet wurde, war einfach strukturiert und wahrscheinlich KI-generiert. Experten warnen vor dieser neuen Bedrohungskategorie.",
-      "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/"
+      "text": "KI-Modelle entwickeln \"Neuralese\", eine nur von KI verständliche Sprache, was Transparenz und menschliche Kontrolle gefährdet.",
+      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/"
     },
     {
-      "text": "Amazon testet Lieferroboter in Texas erneut nach vier Jahren Pause. Die vierbeinigen Roboter können Treppen steigen und arbeiten unter menschlicher Aufsicht.",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/"
+      "text": "OpenAI investiert bis zu $100 Millionen in San Francisco Housing-Fonds zur Unterstützung von Wohnungsprojekten.",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing"
     }
   ]
 }

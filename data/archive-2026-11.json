@@ -1,5 +1,187 @@
 [
   {
+    "title": "What happens to mathematics when AI becomes an oracle?",
+    "link": "https://arstechnica.com/science/2026/11/what-happens-to-mathematics-when-ai-becames-an-oracle/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-10T20:30:01.000Z"
+  },
+  {
+    "title": "The US is winning the AI race. Jensen Huang could have blown it",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1031063/jensen-huang-ai-race-us-china-spy",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-10T19:04:05.000Z"
+  },
+  {
+    "title": "ChatGPT is getting verified AI ‘Business Agents’",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1030552/openai-chatgpt-business-agents-hub",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-10T18:00:00.000Z"
+  },
+  {
+    "title": "The indie game community is in disarray over AI and Big Walk",
+    "link": "https://www.theverge.com/games/1030994/big-walk-independent-games-festival-igf-ai",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-10T17:32:47.000Z"
+  },
+  {
+    "title": "Gemini 4 Carbon is now available",
+    "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+    "source": "Google DeepMind",
+    "category": "Research",
+    "pubDate": "2026-11-10T16:03:47.000Z"
+  },
+  {
+    "title": "This New Linux-Based Desktop Operating System Is Built for AI Nerds",
+    "link": "https://www.wired.com/story/kora-new-linux-based-desktop-operating-system-is-built-for-ai-nerds/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-10T14:00:00.000Z"
+  },
+  {
+    "title": "Cyberattacks threaten to make open-source AI a little less open, Hugging Face exec warns",
+    "link": "https://techcrunch.com/2026/11/10/cyberattacks-threaten-to-make-open-source-ai-a-little-less-open-hugging-face-exec-warns/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-10T13:00:00.000Z"
+  },
+  {
+    "title": "Ukraine’s fiber-optic drones get squeezed by AI data center demand",
+    "link": "https://arstechnica.com/gadgets/2026/11/ukraines-fiber-optic-drones-get-squeezed-by-ai-data-center-demand/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-10T12:15:32.000Z"
+  },
+  {
+    "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+    "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
+    "source": "Google DeepMind",
+    "category": "Research",
+    "pubDate": "2026-11-10T12:02:28.000Z"
+  },
+  {
+    "title": "Helping caregivers use AI in everyday life",
+    "link": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-11-10T12:00:00.000Z"
+  },
+  {
+    "title": "Tear Down Those Guardrails! Meet the Renegades Freeing Chatbots From Corporate Enslavers",
+    "link": "https://www.wired.com/story/tear-down-those-guardrails-meet-the-renegades-freeing-chatbots-from-corporate-enslavers/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-10T11:00:00.000Z"
+  },
+  {
+    "title": "The AI Safety Debate Has Lost the Plot. We Asked 10 Experts What the Real Nightmares Are",
+    "link": "https://www.wired.com/story/the-ai-safety-debate-has-lost-the-plot-we-asked-10-experts-what-the-real-nightmares-are/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-10T11:00:00.000Z"
+  },
+  {
+    "title": "AI usage generates a fragile codebase",
+    "link": "https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/",
+    "source": "Hacker News AI",
+    "category": "Community",
+    "pubDate": "2026-11-10T10:25:58.000Z"
+  },
+  {
+    "title": "Closing the AI guidance gap in education",
+    "link": "https://openai.com/index/closing-ai-guidance-gap-education",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-11-10T09:00:00.000Z"
+  },
+  {
+    "title": "Fireworks AI security breach impacts Notion and their customers",
+    "link": "https://www.notion.com/help/security-incident-involving-a-third-party-ai-vendor",
+    "source": "Hacker News AI",
+    "category": "Community",
+    "pubDate": "2026-11-10T07:19:38.000Z"
+  },
+  {
+    "title": "Otter AI can now follow conversations across 30+ languages",
+    "link": "https://techcrunch.com/2026/11/09/otter-ai-can-now-follow-conversations-across-30-languages/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-10T07:00:00.000Z"
+  },
+  {
+    "title": "Security Flaws Across UK Government Sites Exposed ‘God-Tier’ Information",
+    "link": "https://www.wired.com/story/security-flaws-across-uk-government-sites-exposed-god-tier-information/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-10T07:00:00.000Z"
+  },
+  {
+    "title": "Anthropic reportedly plans to move forward with IPO plans",
+    "link": "https://techcrunch.com/2026/11/09/anthropic-reportedly-plans-to-move-forward-with-ipo-plans/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-10T01:27:12.000Z"
+  },
+  {
+    "title": "David Ellison says AI could be the ‘biggest creative unlock in modern history’",
+    "link": "https://www.theverge.com/entertainment/1030510/paramount-skydance-david-ellison-ai",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-10T00:28:49.000Z"
+  },
+  {
+    "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+    "link": "https://huggingface.co/blog/hub-gcp-marketplace",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-11-10T00:00:00.000Z"
+  },
+  {
+    "title": "Decision Models in Hugging Face",
+    "link": "https://huggingface.co/blog/decision",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-11-10T00:00:00.000Z"
+  },
+  {
+    "title": "What could China get from Jensen Huang?",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1030328/what-could-china-get-from-jensen-huang",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-09T23:51:58.000Z"
+  },
+  {
+    "title": "Here’s what Trump said he knew about Jensen Huang",
+    "link": "https://www.theverge.com/tech/1030446/trump-jensen-huang-press-conference",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-09T23:47:46.000Z"
+  },
+  {
+    "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+    "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+    "source": "Google DeepMind",
+    "category": "Research",
+    "pubDate": "2026-11-09T19:51:47.000Z"
+  },
+  {
+    "title": "The backlash about data centers might really just be about electricity",
+    "link": "https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-11-09T19:35:33.000Z"
+  },
+  {
+    "title": "ChatGPT Enterprise now available in AWS Marketplace",
+    "link": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-11-09T19:00:00.000Z"
+  },
+  {
     "title": "Claude Code is accidentally exposing secrets all over GitHub",
     "link": "https://arstechnica.com/ai/2026/11/claude-code-settings-files-expose-thousands-of-secrets-on-github/",
     "source": "Ars Technica AI",
