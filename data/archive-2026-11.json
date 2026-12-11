@@ -1,5 +1,117 @@
 [
   {
+    "title": "I Saw the Future of Robotics in a Virtual Duck That Chases My Cat",
+    "link": "https://www.wired.com/story/i-trained-a-microduck-to-be-my-cats-butler/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-11T19:55:54.000Z"
+  },
+  {
+    "title": "Taiwan’s chipmaking giant TSMC to invest $1B in Anthropic, OpenAI",
+    "link": "https://arstechnica.com/ai/2026/11/taiwans-chipmaking-giant-tsmc-to-invest-1b-in-anthropic-openai/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-11T18:16:40.000Z"
+  },
+  {
+    "title": "Big Walk used AI to fix a bug. Now the indie gaming world is having a reckoning.",
+    "link": "https://arstechnica.com/gaming/2026/11/big-walk-used-ai-to-fix-a-bug-now-the-indie-gaming-world-is-having-a-reckoning/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-11T17:37:32.000Z"
+  },
+  {
+    "title": "Google’s Tabletop AI experiment lets you build custom collaboration apps",
+    "link": "https://www.theverge.com/tech/1031526/google-tabletop-ai-experiment-waitlist-availability",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-11T16:00:00.000Z"
+  },
+  {
+    "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+    "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+    "source": "Google DeepMind",
+    "category": "Research",
+    "pubDate": "2026-11-11T15:00:15.000Z"
+  },
+  {
+    "title": "Google DeepMind just mathematically verified key parts of Signal",
+    "link": "https://arstechnica.com/ai/2026/11/signals-encryption-just-passed-an-ai-powered-mathematical-checkup/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-11T14:08:57.000Z"
+  },
+  {
+    "title": "A 13-Year-Old Asked AI About Suicide on Her School Laptop. It Didn’t Get Flagged for Weeks",
+    "link": "https://www.wired.com/story/teen-girl-asked-gemini-about-suicide-for-months-until-it-was-flagged/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-11T11:00:00.000Z"
+  },
+  {
+    "title": "ChatGPT Plus for veterans and servicemembers",
+    "link": "https://openai.com/index/chatgpt-plus-for-veterans",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-11-11T08:00:00.000Z"
+  },
+  {
+    "title": "Nvidia’s crisis has corporate governance experts reaching for the popcorn",
+    "link": "https://techcrunch.com/2026/11/10/nvidias-crisis-has-corporate-governance-experts-reaching-for-the-popcorn/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-11T07:30:51.000Z"
+  },
+  {
+    "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+    "link": "https://huggingface.co/blog/qvac/botpsy",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-11-11T05:01:16.000Z"
+  },
+  {
+    "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+    "link": "https://huggingface.co/blog/token-pooling",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-11-11T00:00:00.000Z"
+  },
+  {
+    "title": "Ring cameras go mobile as Amazon debuts AI-powered security drone and robot",
+    "link": "https://arstechnica.com/ai/2026/11/ring-cameras-go-mobile-as-amazon-debuts-ai-powered-security-drone-and-robot/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-10T22:35:01.000Z"
+  },
+  {
+    "title": "Apple has new Mac app coming to make running local AI models easy",
+    "link": "https://9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy/",
+    "source": "Hacker News AI",
+    "category": "Community",
+    "pubDate": "2026-11-10T21:25:03.000Z"
+  },
+  {
+    "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
+    "link": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-10T21:12:59.000Z"
+  },
+  {
+    "title": "OpenAI acquires Odessia, travel startup created by Sonder founder",
+    "link": "https://techcrunch.com/2026/11/10/openai-acquires-odessia-travel-startup-created-by-sonder-founder/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-10T21:08:52.000Z"
+  },
+  {
+    "title": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect",
+    "link": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-10T20:52:13.000Z"
+  },
+  {
     "title": "What happens to mathematics when AI becomes an oracle?",
     "link": "https://arstechnica.com/science/2026/11/what-happens-to-mathematics-when-ai-becames-an-oracle/",
     "source": "Ars Technica AI",

@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "items": [
     {
-      "text": "Amazon plant für 2027 mobile KI-Gadgets mit agentengesteuerten Funktionen. SVP Panos Panay deutet auf Smart Glasses und verschiedene Formfaktoren an, lehnt aber Smartphone-Bestätigung ab.",
-      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
+      "text": "OpenAI präsentiert GPT-6.3 Astra mit nativer Video- und Audio-Verarbeitung statt nur Bildanalyse und Texttranskripten.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
     },
     {
-      "text": "Google startet zwei neue Gemini-Transkriptionsmodelle direkt in der App mit Unterstützung für bis zu acht Stunden Audio-Transkription.",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+      "text": "Mozilla nutzte GPT-6 Cyber und fand in drei Wochen 146 Firefox-Bugs, davon 17 kritische Sicherheitslücken.",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
     },
     {
-      "text": "Gemini 4 für Notebook verspricht 93% weniger Halluzinationen und schnellere, genauere Antworten für Google-AI-Abonnenten.",
-      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+      "text": "Google DeepMind stellt CANOS-PST und CANOS-Switch vor – neue ML-Modelle zur Entlastung von Stromnetzen in Millisekunden.",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
     },
     {
-      "text": "Gemini in Chrome kann gespeicherte KI-Fähigkeiten nun automatisch anwenden und verbessert die Benutzerproduktivität.",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+      "text": "Ein SpaceX-inspiriertes Heat-Pump-Startup sammelt 320 Millionen Dollar zur Kühlung von Rechenzentren.",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
     },
     {
-      "text": "Zwei überparteiliche US-Hausbills mit bis zu $10M Tagesgeldstrafen und $10K Nutzergeldern zielen auf Open-Weight-KI-Modelle ab.",
-      "url": "https://twitter.com/superalesha/status/2130956967006908910"
+      "text": "OpenFace schafft permanentes Archiv für Open-Source-AI-Modelle via BitTorrent-Swarms und dezentraler Speicherung.",
+      "url": "https://openface.co/"
     },
     {
-      "text": "KI-Modelle entwickeln \"Neuralese\", eine nur von KI verständliche Sprache, was Transparenz und menschliche Kontrolle gefährdet.",
-      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/"
+      "text": "Politische Debatte: Nationalisierung von KI stellt Sicherheitsfreigabe-Anforderungen vor Herausforderungen.",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
     },
     {
-      "text": "OpenAI investiert bis zu $100 Millionen in San Francisco Housing-Fonds zur Unterstützung von Wohnungsprojekten.",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing"
+      "text": "Meta's Muse Charm – ein 300-Dollar AI-Agent-Gadget, das als Smartphone-App besser funktionieren würde.",
+      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review"
     }
   ]
 }
