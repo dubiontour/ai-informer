@@ -1,5 +1,68 @@
 [
   {
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-12T19:13:02.000Z"
+  },
+  {
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-12T18:00:00.000Z"
+  },
+  {
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-12T17:27:55.000Z"
+  },
+  {
+    "title": "OpenAI’s new water and power numbers are missing the big picture",
+    "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-12T17:24:57.000Z"
+  },
+  {
+    "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+    "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-12T13:00:00.000Z"
+  },
+  {
+    "title": "AI fan films have none of their low-budget predecessors’ human charm",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-12T12:00:00.000Z"
+  },
+  {
+    "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+    "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-12T10:30:00.000Z"
+  },
+  {
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "source": "Hacker News AI",
+    "category": "Community",
+    "pubDate": "2026-12-12T06:09:21.000Z"
+  },
+  {
+    "title": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
+    "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-12T00:11:21.000Z"
+  },
+  {
     "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
     "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
     "source": "TechCrunch AI",
@@ -2763,138 +2826,5 @@
     "source": "The Verge AI",
     "category": "News",
     "pubDate": "2026-11-12T21:55:32.000Z"
-  },
-  {
-    "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
-    "link": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
-    "source": "MIT Tech Review",
-    "category": "News",
-    "pubDate": "2026-11-12T20:16:24.000Z"
-  },
-  {
-    "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-    "link": "https://openai.com/business/customer-stories/amplitude",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-12T20:00:00.000Z"
-  },
-  {
-    "title": "Ars Live: What drone attacks on data centers mean for modern life in the cloud",
-    "link": "https://arstechnica.com/gadgets/2026/11/ars-live-can-the-cloud-survive-drone-strikes-on-data-centers/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-11-12T19:59:59.000Z"
-  },
-  {
-    "title": "No, AI agents did not discover a previously unknown Maya site",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1032125/ai-agents-maya-site-archeology-discovery",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-12T19:42:40.000Z"
-  },
-  {
-    "title": "Google rolls out Gemini 4 Hydrogen, finally replacing 3.8 Flash",
-    "link": "https://arstechnica.com/google/2026/11/google-rolls-out-gemini-4-hydrogen-finally-replacing-3-8-flash/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-11-12T19:23:03.000Z"
-  },
-  {
-    "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-    "link": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-    "source": "Hugging Face",
-    "category": "Tools",
-    "pubDate": "2026-11-12T19:07:35.000Z"
-  },
-  {
-    "title": "Introducing Gemini 4 Hydrogen",
-    "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-    "source": "Google DeepMind",
-    "category": "Research",
-    "pubDate": "2026-11-12T18:00:50.000Z"
-  },
-  {
-    "title": "Nine Korean startups vie for a spot in Disrupt 2027&#8217;s Startup Battlefield 200 competition",
-    "link": "https://techcrunch.com/2026/11/12/nine-korean-startups-vie-for-a-spot-in-disrupt-2027s-startup-battlefield-200-competition/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-12T13:26:25.000Z"
-  },
-  {
-    "title": "Gondola doubles revenue as its team builds more with Codex",
-    "link": "https://openai.com/business/customer-stories/gondola",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-12T12:00:00.000Z"
-  },
-  {
-    "title": "Alex Karp Said He’s a ‘Progressive.’ OK! Here’s Some Other Stuff He’s Said Recently",
-    "link": "https://www.wired.com/story/alex-karp-said-hes-a-progressive-ok-heres-some-other-stuff-hes-said-recently/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-12T10:30:00.000Z"
-  },
-  {
-    "title": "Google Wanted Spirit Airlines Data. Flight Attendants Found a Way to Opt Out",
-    "link": "https://www.wired.com/story/google-wanted-spirit-airlines-data-flight-attendants-found-a-way-to-opt-out/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-12T10:15:00.000Z"
-  },
-  {
-    "title": "Holiday Extras is rethinking what it can build with Codex",
-    "link": "https://openai.com/business/customer-stories/holidays-extras-codex",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-12T09:30:00.000Z"
-  },
-  {
-    "title": "Who could replace Jensen Huang? A highly unscientific list of possible successors",
-    "link": "https://techcrunch.com/2026/11/11/who-could-replace-jensen-huang-a-highly-unscientific-list-of-possible-successors/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-12T03:13:10.000Z"
-  },
-  {
-    "title": "Gilbert + Tobin rethinks the business of law with AI",
-    "link": "https://openai.com/index/gilbert-tobin-sam-nickless",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-12T00:00:00.000Z"
-  },
-  {
-    "title": "Supporting research on AI and children’s safety",
-    "link": "https://openai.com/index/children-first-declaration",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-12T00:00:00.000Z"
-  },
-  {
-    "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-    "link": "https://huggingface.co/blog/3d-lora-finetuning",
-    "source": "Hugging Face",
-    "category": "Tools",
-    "pubDate": "2026-11-12T00:00:00.000Z"
-  },
-  {
-    "title": "The unfolding Jensen Huang scandal: a timeline",
-    "link": "https://techcrunch.com/2026/11/11/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-11T23:50:00.000Z"
-  },
-  {
-    "title": "Nvidia is reportedly preparing to fire Jensen Huang",
-    "link": "https://www.theverge.com/tech/1031652/jensen-huang-rumor",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-11T22:44:36.000Z"
-  },
-  {
-    "title": "United won’t let your AI agent book your flight",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-11T21:54:21.000Z"
   }
 ]
