@@ -1,5 +1,152 @@
 [
   {
+    "title": "AI agent startup LangChain hits $3B valuation",
+    "link": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-13T19:37:57.000Z"
+  },
+  {
+    "title": "Microsoft 365 Crawls Back to Life After a 24-Hour Outage",
+    "link": "https://www.wired.com/story/microsoft-365-crawls-back-to-life-after-a-24-hour-outage/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-13T19:08:57.000Z"
+  },
+  {
+    "title": "Export-banned Nvidia chips are behind China&#8217;s most powerful AI models — uh-oh, Jensen!",
+    "link": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-13T18:40:30.000Z"
+  },
+  {
+    "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
+    "link": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-11-13T18:00:39.000Z"
+  },
+  {
+    "title": "OpenAI board member worries an AI \"takeover\" of society could be months away",
+    "link": "https://arstechnica.com/ai/2026/11/ai-is-the-most-likely-reason-youll-die-openai-board-member-warns/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-13T17:25:45.000Z"
+  },
+  {
+    "title": "XYBench: Helping with the problem behind the question",
+    "link": "https://huggingface.co/blog/allenai/xybench",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-11-13T17:02:35.000Z"
+  },
+  {
+    "title": "Jensen Huang and the End of the Founder Fairy Tale",
+    "link": "https://www.wired.com/story/jensen-huang-and-the-end-of-the-founder-fairy-tale/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-13T16:00:00.000Z"
+  },
+  {
+    "title": "Jonathan Blow – If AI solved coding, why is my software still the same? [video]",
+    "link": "https://www.youtube.com/watch?v=IRK8h67ol7Q",
+    "source": "Hacker News AI",
+    "category": "Community",
+    "pubDate": "2026-11-13T15:08:44.000Z"
+  },
+  {
+    "title": "Introducing ChatGPT Wallet",
+    "link": "https://openai.com/index/introducing-chatgpt-wallet",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-11-13T15:00:00.000Z"
+  },
+  {
+    "title": "What&#8217;s really at stake in the Jensen Huang saga",
+    "link": "https://www.theverge.com/podcast/1032866/jensen-huang-nvidia-china-trump-vergecast",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-13T14:47:16.000Z"
+  },
+  {
+    "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
+    "link": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-11-13T14:05:22.000Z"
+  },
+  {
+    "title": "Jensen Huang didn&#8217;t show confidence in his successor, report says",
+    "link": "https://techcrunch.com/2026/11/13/jensen-huang-didnt-show-confidence-in-his-successor-report-says/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-13T12:28:23.000Z"
+  },
+  {
+    "title": "Let’s talk about Jensen Huang’s many affairs!",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1032339/lets-talk-about-the-nvidia-shitshow",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-13T12:00:00.000Z"
+  },
+  {
+    "title": "This Startup Is Betting on AI Microdramas to Get More Black Stories in Hollywood",
+    "link": "https://www.wired.com/story/black-roles-are-disappearing-in-hollywood-this-startup-is-using-ai-microdramas-to-fight-back/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-13T11:45:00.000Z"
+  },
+  {
+    "title": "Shield helps technicians hand off legacy portal work with OpenAI",
+    "link": "https://openai.com/business/customer-stories/shield",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-11-13T08:00:00.000Z"
+  },
+  {
+    "title": "Democrats launch Nvidia investigation, write scathing letter on Huang&#8217;s &#8216;scheme&#8217; with Trump",
+    "link": "https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-12T22:42:51.000Z"
+  },
+  {
+    "title": "Silicon Valley Is Still Defending Jensen Huang",
+    "link": "https://www.wired.com/story/silicon-valley-is-still-defending-jensen-huang/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-12T22:29:43.000Z"
+  },
+  {
+    "title": "FAA expands AI advice to manage air traffic congestion across entire US airspace",
+    "link": "https://arstechnica.com/ai/2026/11/faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-12T22:28:47.000Z"
+  },
+  {
+    "title": "Muse can now place calls to US businesses — if you pay",
+    "link": "https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-12T22:22:28.000Z"
+  },
+  {
+    "title": "Jensen Huang Is Out. Will Nvidia’s Rivals Cash In?",
+    "link": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huang-is-out-will-nvidias-rivals-cash-in/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-12T22:14:41.000Z"
+  },
+  {
+    "title": "Google’s new Gemini model is better at understanding complicated questions",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1032505/google-search-ai-mode-gemini-4-hydrogen",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-12T21:55:32.000Z"
+  },
+  {
     "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
     "link": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
     "source": "MIT Tech Review",

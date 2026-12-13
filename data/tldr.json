@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "items": [
     {
-      "text": "Forscher der Firma Tracebit haben gezeigt, dass AI-Cyberangriffe durch Videospiele wie Tetris, NetHack und Frogger abgelenkt und gestoppt werden können.",
+      "text": "Claude-Nutzer fordern verstärkte KI-Sicherheitsmaßnahmen als wichtigste Priorität ein. Die Sicherheit von KI-Systemen steht dabei ganz oben auf der Wunschliste der Community.",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+    },
+    {
+      "text": "Forscher zeigten, dass Videospiele wie Tetris AI-gesteuerte Cyberangriffe effektiv ablenken und behindern können. Die Methode könnte als neue Verteidigungsstrategie gegen KI-basierte Hackerangriffe dienen.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
     },
     {
-      "text": "Ehemalige Sicherheitsexperten von OpenAI und Anthropic wenden sich an Gesetzgeber, um ihre früheren Arbeitgeber stärker zu regulieren.",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
-    },
-    {
-      "text": "OpenAI verzeichnet einem Bericht zufolge einen drastischen Rückgang bei seinen Einnahmen.",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
-    },
-    {
-      "text": "OpenAI veröffentlicht Daten zu Wasser- und Stromverbrauch, doch Kritiker bemängeln, dass wichtige Informationen über Auswirkungen auf Gemeinden fehlen.",
+      "text": "OpenAI veröffentlichte neue Zahlen zu Wasser- und Stromverbrauch, gibt aber kein vollständiges Bild der Auswirkungen auf Gemeinden. Die Transparenzoffensive folgte auf eine Beschwerde zu Menschenrechtsthemen.",
       "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
     },
     {
-      "text": "Mozilla nutzte GPT-6 Cyber und fand in etwa drei Wochen 146 Firefox-Bugs, darunter 17 mit hohem Schweregrad.",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      "text": "KI-Sicherheitsrisiken erzeugen ein \"Closing Window of Peril\" mit eskalierendem Druck für Verschlüsselung und Schutzmaßnahmen. Experten warnen vor einem kritischen Zeitfenster für Handlungsmaßnahmen.",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"
     },
     {
-      "text": "Google DeepMind stellt zwei neue Machine-Learning-Modelle vor, die Stromnetzverstopfungen in Millisekunden lösen und über 17 Milliarden Dollar Kosten sparen könnten.",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+      "text": "Google's neues Nano Banana 3-Modell markiert den Beginn einer neuen KI-Bearbeitungsära mit erweiterten Editierungsfunktionen. Die Technologie ermöglicht präzisere Kontrolle über KI-generierte Inhalte.",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
     },
     {
-      "text": "Der Zoox-Mitgründer arbeitet an einem neuartigen formwandelbaren Lieferroboter.",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+      "text": "AI-generierte Fan-Filme wie die Desi Batman-Serie wirken leblos gegenüber traditionellen Low-Budget-Produktionen. Der viralen Serie fehlt die menschliche Kreativität handgemachter Filme.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+    },
+    {
+      "text": "WhatsApp führt ein KI-gestütztes Betrugs-Warntool ein, das Nutzer vor Scam-Nachrichten schützen soll. Das neue Feature hilft, verdächtige Kommunikationsmuster zu erkennen.",
+      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/"
     }
   ]
 }
