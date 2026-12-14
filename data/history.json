@@ -1,5 +1,124 @@
 [
   {
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-12-14T21:49:44.000Z"
+  },
+  {
+    "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+    "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-14T20:41:52.000Z"
+  },
+  {
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "link": "https://openai.com/index/norad-tracks-santa-2026",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-12-14T20:00:00.000Z"
+  },
+  {
+    "title": "OpenAI&#8217;s Skydive offers high-speed voice-controlled computer use",
+    "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-14T19:38:11.000Z"
+  },
+  {
+    "title": "Apple says Siri Recap and Live Rewind won&#8217;t ship with its latest software update",
+    "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-14T19:32:28.000Z"
+  },
+  {
+    "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-14T19:00:00.000Z"
+  },
+  {
+    "title": "Apple’s iOS 27.3 update expands Siri AI",
+    "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-14T18:32:19.000Z"
+  },
+  {
+    "title": "Apple is delaying Siri Recap and Live Rewind",
+    "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-14T18:16:12.000Z"
+  },
+  {
+    "title": "The AI clone economy",
+    "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-12-14T18:07:49.000Z"
+  },
+  {
+    "title": "Meet Skydive",
+    "link": "https://openai.com/index/meet-skydive",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-12-14T18:00:00.000Z"
+  },
+  {
+    "title": "Is insurance the answer?",
+    "link": "https://openai.com/index/is-insurance-the-answer",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-12-14T18:00:00.000Z"
+  },
+  {
+    "title": "Google Takes on Meta’s Muse With Gemini Agent",
+    "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-14T17:01:57.000Z"
+  },
+  {
+    "title": "The free Gemini Agent begins rolling out in Gemini app today",
+    "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-12-14T17:00:04.000Z"
+  },
+  {
+    "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+    "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-12-14T12:00:59.000Z"
+  },
+  {
+    "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+    "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-14T12:00:00.000Z"
+  },
+  {
+    "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+    "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-14T11:30:00.000Z"
+  },
+  {
+    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-12-14T10:00:00.000Z"
+  },
+  {
     "title": "Claude users’ biggest request is AI safety",
     "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
     "source": "TechCrunch AI",
@@ -2630,82 +2749,5 @@
     "source": "TechCrunch AI",
     "category": "News",
     "pubDate": "2026-11-15T00:08:07.000Z"
-  },
-  {
-    "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
-    "link": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-14T21:41:22.000Z"
-  },
-  {
-    "title": "The AI graveyard: a running list of projects and startups that didn&#8217;t make it",
-    "link": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-14T17:30:00.000Z"
-  },
-  {
-    "title": "The OpenAI board member who fired Sam Altman says we still can&#8217;t trust AI CEOs",
-    "link": "https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-14T15:00:00.000Z"
-  },
-  {
-    "title": "Beware the New AI-Fueled Ransomware Boom",
-    "link": "https://www.wired.com/story/beware-the-new-ai-fueled-ransomware-boom/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-14T13:00:00.000Z"
-  },
-  {
-    "title": "Jensen Huang and the decline of the visionary showman founder CEO",
-    "link": "https://www.theverge.com/tech/1033781/nvidia-jensen-huang-last-visionary-showman-founder-ceo",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-14T12:00:00.000Z"
-  },
-  {
-    "title": "No Pilots. Few Air Traffic Controllers. What Could Go Wrong?",
-    "link": "https://www.wired.com/story/no-pilots-few-air-traffic-controllers-what-could-go-wrong/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-14T11:00:00.000Z"
-  },
-  {
-    "title": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
-    "link": "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
-    "source": "Hacker News AI",
-    "category": "Community",
-    "pubDate": "2026-11-14T02:52:59.000Z"
-  },
-  {
-    "title": "Amazon has a plan to index the world’s online shopping data",
-    "link": "https://www.theverge.com/tech/1033697/amazon-world-product-graph-ai-search",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-13T23:49:11.000Z"
-  },
-  {
-    "title": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
-    "link": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-13T22:43:00.000Z"
-  },
-  {
-    "title": "FAA expands AI advice to manage air traffic congestion across entire US airspace",
-    "link": "https://arstechnica.com/features/2026/11/faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-11-13T21:20:47.000Z"
-  },
-  {
-    "title": "ChatGPT Wallet lets OpenAI’s Dots agents make purchases for you",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-13T20:45:10.000Z"
   }
 ]
