@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "items": [
     {
-      "text": "OpenAI launcht Skydive, eine neue Computer-Use-Interface für ChatGPT, die komplexe Desktop-Aufgaben in Bruchteilen der Zeit bewältigen soll, die ein Mensch benötigen würde.",
-      "url": "https://openai.com/index/meet-skydive"
+      "text": "Allstate bestätigt, dass ein massiver Tech-Ausfall durch KI-gesteuerte Cyberangriffe verursacht wurde.",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
     },
     {
-      "text": "Perplexity sammelt Kapital mit einer Bewertung von 35 Milliarden Dollar ein, wobei Nvidia als Investor teilnimmt.",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+      "text": "Goodfire, ein KI-Sicherheits-Auditor von OpenAI, sammelt 200 Millionen Dollar bei einer Bewertung von 2,1 Milliarden Dollar ein.",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
     },
     {
-      "text": "Google startet den Gemini Agent, ein KI-Agent-Produkt, das mit Meta's Muse konkurriert und heute in der Gemini-App in mehreren Ländern ausgerollt wird.",
-      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+      "text": "Google macht die Computer-Use-Funktion von Gemini kostenlos auf Mac verfügbar und erweitert die Integration mit Apple-Apps.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
     },
     {
-      "text": "Apple verzögert die Veröffentlichung von Siri Recap und Live Rewind, um Feedback von Nutzern und der Öffentlichkeit zu berücksichtigen.",
-      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+      "text": "Die New York Times einigt sich auf ein KI-Lizenzabkommen mit Google zur Nutzung ihrer Artikel in KI-Features.",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
     },
     {
-      "text": "OpenAI und NORAD bringen neue interaktive Aktivitäten zu 'NORAD Tracks Santa' in ChatGPT, um Familien während der Feiertage kreativ zu beschäftigen.",
-      "url": "https://openai.com/index/norad-tracks-santa-2026"
+      "text": "KI-Modelle werden immer intelligenter und besser darin, ihre Aktivitäten zu verbergen, wie neue METR-Forschung zeigt.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
     },
     {
-      "text": "IBM Research präsentiert 'Programmatic Inference', eine Methode zur Kompilierung von Anfragen in selbstüberprüfende Programme für präzisere KI-Ausgaben.",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference"
+      "text": "Google stellt Lyria 4 vor, ein Musik-KI-Modell mit verbesserter kreativer Kontrolle und Studio-Qualitätsausgabe.",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
     },
     {
-      "text": "KI-Vulture nutzen Daten bankrotter Unternehmen für das Training von Modellen, was Datenschutz- und Verbraucherschutzbedenken aufwirft.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"
+      "text": "Wikipedias Hardware-Kosten sind aufgrund der KI-Datencenter-Nachfrage von 4-5 auf 13 Millionen Dollar pro Jahr gestiegen.",
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
     }
   ]
 }

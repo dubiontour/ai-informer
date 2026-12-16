@@ -1,5 +1,138 @@
 [
   {
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-15T23:48:41.000Z"
+  },
+  {
+    "title": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
+    "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-15T23:35:00.000Z"
+  },
+  {
+    "title": "Gemini’s computer use is now free on Mac",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-15T21:45:14.000Z"
+  },
+  {
+    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-15T21:34:10.000Z"
+  },
+  {
+    "title": "The New York Times reaches AI licensing deal with Google",
+    "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-15T21:09:49.000Z"
+  },
+  {
+    "title": "AI is getting smarter — and better at hiding what it’s up to",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-15T19:00:00.000Z"
+  },
+  {
+    "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+    "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-12-15T18:49:20.000Z"
+  },
+  {
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "source": "Google DeepMind",
+    "category": "Research",
+    "pubDate": "2026-12-15T18:01:30.000Z"
+  },
+  {
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-12-15T18:00:53.000Z"
+  },
+  {
+    "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+    "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-12-15T18:00:31.000Z"
+  },
+  {
+    "title": "The judgement bubble",
+    "link": "https://openai.com/index/the-judgement-bubble",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-12-15T18:00:00.000Z"
+  },
+  {
+    "title": "Dynamic Weird Machine Programming",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-12-15T18:00:00.000Z"
+  },
+  {
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "source": "Google DeepMind",
+    "category": "Research",
+    "pubDate": "2026-12-15T17:53:30.000Z"
+  },
+  {
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-12-15T15:47:52.000Z"
+  },
+  {
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-12-15T15:13:08.000Z"
+  },
+  {
+    "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+    "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-15T10:00:00.000Z"
+  },
+  {
+    "title": "Gemini Decision 2: A frontier decision model",
+    "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "source": "Google DeepMind",
+    "category": "Research",
+    "pubDate": "2026-12-15T09:55:26.000Z"
+  },
+  {
+    "title": "AI taught robots to think. Now they need to learn to move.",
+    "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-12-15T08:24:23.000Z"
+  },
+  {
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "link": "https://openai.com/index/enterprise-ai-in-2027",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-12-15T06:00:00.000Z"
+  },
+  {
     "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
     "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
     "source": "Hugging Face",
@@ -2693,61 +2826,5 @@
     "source": "The Verge AI",
     "category": "News",
     "pubDate": "2026-11-16T01:26:56.000Z"
-  },
-  {
-    "title": "The King’s Trust and OpenAI launch £1m partnership",
-    "link": "https://openai.com/index/the-kings-trust-and-openai",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-16T00:00:00.000Z"
-  },
-  {
-    "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-    "link": "https://huggingface.co/blog/openrouter",
-    "source": "Hugging Face",
-    "category": "Tools",
-    "pubDate": "2026-11-16T00:00:00.000Z"
-  },
-  {
-    "title": "Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market",
-    "link": "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-15T23:30:00.000Z"
-  },
-  {
-    "title": "A step toward defining the Standard Model on a lattice",
-    "link": "https://openai.com/index/step-toward-defining-the-standard-model",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-15T22:00:01.000Z"
-  },
-  {
-    "title": "Jensen Huang might be plotting a return and more of the latest Nvidia drama",
-    "link": "https://www.theverge.com/tech/1033999/jensen-huang-return-nvidia-megaspeed",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-15T20:43:49.000Z"
-  },
-  {
-    "title": "AI DJs Completely Kill My Groove",
-    "link": "https://www.wired.com/story/ai-djs-completely-kill-my-groove/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-15T12:00:00.000Z"
-  },
-  {
-    "title": "This AI Tamagotchi Turns Everyday Objects Into Needy Virtual Pets",
-    "link": "https://www.wired.com/story/this-ai-tamagotchi-oats-turns-everyday-objects-into-needy-virtual-pets/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-15T11:00:00.000Z"
-  },
-  {
-    "title": "Where was Nvidia&#8217;s security team?",
-    "link": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-15T00:08:07.000Z"
   }
 ]

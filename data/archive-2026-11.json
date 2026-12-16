@@ -1,5 +1,61 @@
 [
   {
+    "title": "The King’s Trust and OpenAI launch £1m partnership",
+    "link": "https://openai.com/index/the-kings-trust-and-openai",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-11-16T00:00:00.000Z"
+  },
+  {
+    "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+    "link": "https://huggingface.co/blog/openrouter",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-11-16T00:00:00.000Z"
+  },
+  {
+    "title": "Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market",
+    "link": "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-15T23:30:00.000Z"
+  },
+  {
+    "title": "A step toward defining the Standard Model on a lattice",
+    "link": "https://openai.com/index/step-toward-defining-the-standard-model",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-11-15T22:00:01.000Z"
+  },
+  {
+    "title": "Jensen Huang might be plotting a return and more of the latest Nvidia drama",
+    "link": "https://www.theverge.com/tech/1033999/jensen-huang-return-nvidia-megaspeed",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-15T20:43:49.000Z"
+  },
+  {
+    "title": "AI DJs Completely Kill My Groove",
+    "link": "https://www.wired.com/story/ai-djs-completely-kill-my-groove/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-15T12:00:00.000Z"
+  },
+  {
+    "title": "This AI Tamagotchi Turns Everyday Objects Into Needy Virtual Pets",
+    "link": "https://www.wired.com/story/this-ai-tamagotchi-oats-turns-everyday-objects-into-needy-virtual-pets/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-15T11:00:00.000Z"
+  },
+  {
+    "title": "Where was Nvidia&#8217;s security team?",
+    "link": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-15T00:08:07.000Z"
+  },
+  {
     "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
     "link": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/",
     "source": "TechCrunch AI",
