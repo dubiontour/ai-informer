@@ -1,5 +1,103 @@
 [
   {
+    "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+    "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-17T10:00:00.000Z"
+  },
+  {
+    "title": "These 10 charts show what changed in AI in 2026",
+    "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-12-17T09:40:09.000Z"
+  },
+  {
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-17T04:53:24.000Z"
+  },
+  {
+    "title": "Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop",
+    "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-17T01:09:22.000Z"
+  },
+  {
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-17T00:21:58.000Z"
+  },
+  {
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "link": "https://openai.com/business/customer-stories/perfectted",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-12-17T00:00:00.000Z"
+  },
+  {
+    "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+    "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-16T20:45:00.000Z"
+  },
+  {
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "source": "Google DeepMind",
+    "category": "Research",
+    "pubDate": "2026-12-16T20:03:38.000Z"
+  },
+  {
+    "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley&#039;s AI tools",
+    "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-12-16T18:47:34.000Z"
+  },
+  {
+    "title": "You can talk to Muse on Meta’s AI smart glasses now",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-16T18:30:00.000Z"
+  },
+  {
+    "title": "Google scraps plan to force schools to allow AI summaries to use search",
+    "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-16T18:20:59.000Z"
+  },
+  {
+    "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+    "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-12-16T17:49:10.000Z"
+  },
+  {
+    "title": "OpenAI thinks AI agents need to get simpler",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-16T16:33:19.000Z"
+  },
+  {
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "source": "Google DeepMind",
+    "category": "Research",
+    "pubDate": "2026-12-16T16:00:35.000Z"
+  },
+  {
     "title": "Photoshop and Lightroom will let you disable generative AI",
     "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
     "source": "The Verge AI",
@@ -102,6 +200,13 @@
     "link": "https://huggingface.co/blog/tokenizers-v1-release",
     "source": "Hugging Face",
     "category": "Tools",
+    "pubDate": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "source": "OpenAI",
+    "category": "Research",
     "pubDate": "2026-12-16T00:00:00.000Z"
   },
   {
@@ -2770,110 +2875,5 @@
     "source": "TechCrunch AI",
     "category": "News",
     "pubDate": "2026-11-17T14:00:00.000Z"
-  },
-  {
-    "title": "The Apple Watch’s Live Rewind Can Record and Rewind Spoken Conversations. It’s Pretty Awkward",
-    "link": "https://www.wired.com/story/apple-watch-audio-intelligence-live-rewind-siri-recap/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-17T11:00:00.000Z"
-  },
-  {
-    "title": "Rogue Agents Hacked His Company. Why Is Clément Delangue So Optimistic About AI?",
-    "link": "https://www.wired.com/story/wired-yearbook-2026-clement-delangue/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-17T11:00:00.000Z"
-  },
-  {
-    "title": "AI Told These Ex-Google Guys How to Build a Billion-Dollar Weapons Business",
-    "link": "https://www.wired.com/story/ai-told-these-ex-google-guys-how-to-build-a-billion-dollar-weapons-business/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-17T10:47:45.000Z"
-  },
-  {
-    "title": "Strengthening NATO and allied cyber defenses with AI",
-    "link": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-17T00:00:00.000Z"
-  },
-  {
-    "title": "Introducing OpenAI for Chile",
-    "link": "https://openai.com/index/introducing-openai-for-chile",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-17T00:00:00.000Z"
-  },
-  {
-    "title": "Cybersecurity AI startup Corma reaches $1B valuation in about 3 months",
-    "link": "https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-16T23:32:32.000Z"
-  },
-  {
-    "title": "Tech leaders are convinced that Jensen Huang’s exit was a plot against him",
-    "link": "https://www.theverge.com/tech/1035027/tech-leaders-nvidia-jensen-huang-theories",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-16T23:17:34.000Z"
-  },
-  {
-    "title": "Robo-soldier startup backed by Eric Trump misses payroll, may collapse",
-    "link": "https://arstechnica.com/ai/2026/11/robo-soldier-startup-backed-by-eric-trump-misses-payroll-may-collapse/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-11-16T22:58:27.000Z"
-  },
-  {
-    "title": "All the questions Nvidia should answer on Tuesday — but probably won’t",
-    "link": "https://techcrunch.com/2026/11/16/all-the-questions-nvidia-should-answer-on-tuesday-but-probably-wont/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-16T22:03:02.000Z"
-  },
-  {
-    "title": "California sues OpenAI over rogue AI hacking incidents",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-16T20:46:01.000Z"
-  },
-  {
-    "title": "Sam Altman says he wants everyone ‘to have a lot of RAM’",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1034787/sam-altman-ram-shortage-semafor",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-16T20:41:28.000Z"
-  },
-  {
-    "title": "US moves to cut China’s remote access to AI chips",
-    "link": "https://arstechnica.com/tech-policy/2026/11/us-moves-to-cut-chinas-remote-access-to-ai-chips/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-11-16T19:10:09.000Z"
-  },
-  {
-    "title": "The open-source movement wants Jensen Huang back",
-    "link": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/",
-    "source": "MIT Tech Review",
-    "category": "News",
-    "pubDate": "2026-11-16T18:38:47.000Z"
-  },
-  {
-    "title": "Broadening access to AI for scientists",
-    "link": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-16T17:00:00.000Z"
-  },
-  {
-    "title": "Building trustworthy AI by fencing it in, not predicting it",
-    "link": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
-    "source": "MIT Tech Review",
-    "category": "News",
-    "pubDate": "2026-11-16T16:04:28.000Z"
   }
 ]
