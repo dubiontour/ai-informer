@@ -1,5 +1,124 @@
 [
   {
+    "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+    "link": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-18T10:30:00.000Z"
+  },
+  {
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "link": "https://hamel.dev/blog/posts/benchmarks/",
+    "source": "Hacker News AI",
+    "category": "Community",
+    "pubDate": "2026-12-18T08:44:07.000Z"
+  },
+  {
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-12-18T05:00:13.000Z"
+  },
+  {
+    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-18T02:01:55.000Z"
+  },
+  {
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-18T01:32:25.000Z"
+  },
+  {
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-18T01:02:00.000Z"
+  },
+  {
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-17T22:16:36.000Z"
+  },
+  {
+    "title": "Congress found a guy they’re madder at than Jensen Huang",
+    "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-17T21:56:23.000Z"
+  },
+  {
+    "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+    "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-12-17T21:45:45.000Z"
+  },
+  {
+    "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+    "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-17T21:19:42.000Z"
+  },
+  {
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-12-17T19:24:18.000Z"
+  },
+  {
+    "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+    "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-12-17T19:18:22.000Z"
+  },
+  {
+    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-17T18:53:08.000Z"
+  },
+  {
+    "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+    "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-17T18:42:51.000Z"
+  },
+  {
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-12-17T17:52:43.000Z"
+  },
+  {
+    "title": "Global post-election report",
+    "link": "https://openai.com/index/global-post-election-report",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-12-17T17:00:00.000Z"
+  },
+  {
+    "title": "Open models had a moment this year: Here&#039;s what you need to know about them.",
+    "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-12-17T12:00:05.000Z"
+  },
+  {
     "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
     "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
     "source": "Wired AI",
@@ -2770,110 +2889,5 @@
     "source": "The Verge AI",
     "category": "News",
     "pubDate": "2026-11-18T11:16:53.000Z"
-  },
-  {
-    "title": "This smell startup says its AI nose is as good as a human’s",
-    "link": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
-    "source": "MIT Tech Review",
-    "category": "News",
-    "pubDate": "2026-11-18T10:20:30.000Z"
-  },
-  {
-    "title": "Lovable Wants You to Vibe Code Your Dream Job",
-    "link": "https://www.wired.com/story/lovable-wants-you-to-vibe-code-a-living/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-18T10:00:00.000Z"
-  },
-  {
-    "title": "The Silent Consensus",
-    "link": "https://openai.com/index/the-silent-consensus",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-18T10:00:00.000Z"
-  },
-  {
-    "title": "Research acceleration: The jagged frontier",
-    "link": "https://openai.com/index/research-acceleration-jagged-frontier",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-18T08:00:00.000Z"
-  },
-  {
-    "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-    "link": "https://openai.com/business/customer-stories/sumitomo-life",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-18T08:00:00.000Z"
-  },
-  {
-    "title": "Over a Third of Gen Z-ers Rely on AI for Friendship",
-    "link": "https://www.wired.com/story/over-a-third-of-gen-z-rely-on-ai-for-friendship/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-18T05:01:00.000Z"
-  },
-  {
-    "title": "Copilot is \"the new OS for work,\" and now Office runs inside of it",
-    "link": "https://arstechnica.com/gadgets/2026/11/microsoft-calls-copilot-the-new-os-for-work-at-ignite-keynote/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-11-18T00:27:29.000Z"
-  },
-  {
-    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-    "link": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-18T00:00:00.000Z"
-  },
-  {
-    "title": "Satya Nadella says he’s AGI-pilled now",
-    "link": "https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-17T23:41:18.000Z"
-  },
-  {
-    "title": "Nvidia’s Board Has No Plans to Bring Back Jensen Huang",
-    "link": "https://www.wired.com/story/nvidias-board-has-no-plans-to-reinstate-jensen-huang/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-17T22:19:19.000Z"
-  },
-  {
-    "title": "“Trump was in bed with Jensen”: Critics balk at Huang’s wish to return to Nvidia",
-    "link": "https://arstechnica.com/tech-policy/2026/11/trump-was-in-bed-with-jensen-critics-balk-at-huangs-wish-to-return-to-nvidia/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-11-17T20:32:55.000Z"
-  },
-  {
-    "title": "Introducing GPT-6.2 Astra and Sol",
-    "link": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-17T17:45:00.000Z"
-  },
-  {
-    "title": "Google makes it easier to use Gemini without training AI on your data",
-    "link": "https://arstechnica.com/ai/2026/11/google-will-let-you-opt-out-of-ai-training-in-gemini-without-losing-your-history/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-11-17T16:50:10.000Z"
-  },
-  {
-    "title": "Research Reports",
-    "link": "https://www.technologyreview.com/2026/11/17/1148203/research-reports/",
-    "source": "MIT Tech Review",
-    "category": "News",
-    "pubDate": "2026-11-17T14:39:46.000Z"
-  },
-  {
-    "title": "Spotify&#8217;s new tool aims to stop deepfakes from being attributed to real artists",
-    "link": "https://techcrunch.com/2026/11/17/spotifys-new-tool-aims-to-stop-deepfakes-from-being-attributed-to-real-artists/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-17T14:00:00.000Z"
   }
 ]

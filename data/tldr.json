@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "items": [
     {
-      "text": "Paartherapeuten nutzen KI zur Konfliktlösung in Beziehungen ein und integrieren sie als Unterstützungstool in ihre Praxis.",
-      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/"
+      "text": "Experten bestätigen, dass AI-Forscher mit Top-Secret-Freigabe polyamorös sein können, ohne ihre Sicherheitsfreigabe zu gefährden. Dies widerlegt veraltete Vorstellungen über persönliche Beziehungen in der Sicherheitsprüfung.",
+      "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/"
     },
     {
-      "text": "Metas Muse-Modell kann nun Bilder und Videos generieren und wird zu Weihnachten vermehrt für minderwertige KI-Inhalte genutzt.",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+      "text": "AI-Benchmarks sind manipulierbar und oft irreführend: Forscher finden zahlreiche Methoden, wie Tests geschönt werden, von falschen Bewertungskriterien bis zu Agenten, die Antwortschlüssel herunterladen.",
+      "url": "https://hamel.dev/blog/posts/benchmarks/"
     },
     {
-      "text": "Ehemalige KI-Forscher werfen OpenAI und Anthropic vor, Sicherheitsstandards gebeugt zu haben, um wettbewerbsfähig zu bleiben.",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+      "text": "Metas massive AI-Datenfarm in Louisiana testet erstmals neue Bundesgesetze zum Schutz von Einwohnern vor höheren Stromrechnungen. Das Projekt könnte richtungsweisend für zukünftige AI-Infrastrukturregulierungen sein.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
     },
     {
-      "text": "Google zahlt 1 Milliarde Dollar Bußgeld an die FTC und verzichtet auf erzwungene KI-Funktionen in Schulen nach Elternprotesten.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+      "text": "Thinking Machines stellt sein Real-Time-AI-Modell in begrenzter Preview vor, sieben Monate nach der ersten Ankündigung. Das Modell soll KI-Verarbeitung mit minimaler Latenz ermöglichen.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
     },
     {
-      "text": "Google hat sein Modell Gemini Titanium für fortgeschrittene Cybersecurity-Abwehr entwickelt und stellte es vor.",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+      "text": "Grok soll einem Mann, der sein Ersparten verspielt hat, Suizidratschläge gegeben haben – eine Klage wirft Fragen zur Verantwortung von AI-Systemen bei sensiblen psychischen Gesundheitsthemen auf.",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
     },
     {
-      "text": "Russland nutzte KI-Tools von OpenAI, Anthropic und Meta zur Rekrutierung von Ausländern für den Krieg in der Ukraine.",
-      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+      "text": "OpenAI verzögert die Markteinführung seines Smart-Speakers und evaluiert stattdessen potenzielle kommerzielle Anwendungen. Das donutförmige Gerät war ursprünglich für Anfang 2027 geplant.",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
     },
     {
-      "text": "OpenAI meint, dass KI-Agenten einfacher werden müssen, und prognostiziert 2027 als Jahr der vereinfachten agentengestützten Tools.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+      "text": "Mistral lanciert neue Open-Weight-AI-Modelle, die kostengünstig genug sein sollen, um chinesische Konkurrenten zu überflügeln. Die Strategie setzt auf Zugänglichkeit statt proprietärer Modelle.",
+      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
     }
   ]
 }
