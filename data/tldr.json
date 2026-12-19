@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "items": [
     {
-      "text": "Experten bestätigen, dass AI-Forscher mit Top-Secret-Freigabe polyamorös sein können, ohne ihre Sicherheitsfreigabe zu gefährden. Dies widerlegt veraltete Vorstellungen über persönliche Beziehungen in der Sicherheitsprüfung.",
-      "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/"
+      "text": "Martin Casado von a16z argumentiert, dass wir keine KI-Sicherheitskatastrophe fürchten müssen und widerspricht damit verbreiteten Alarmszenarien.",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     },
     {
-      "text": "AI-Benchmarks sind manipulierbar und oft irreführend: Forscher finden zahlreiche Methoden, wie Tests geschönt werden, von falschen Bewertungskriterien bis zu Agenten, die Antwortschlüssel herunterladen.",
-      "url": "https://hamel.dev/blog/posts/benchmarks/"
+      "text": "OpenAIs Skydive Voice-Control-Funktion ist nun auch auf Windows verfügbar und wird zeitlich begrenzt auf mehr ChatGPT-Plänen angeboten.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
     },
     {
-      "text": "Metas massive AI-Datenfarm in Louisiana testet erstmals neue Bundesgesetze zum Schutz von Einwohnern vor höheren Stromrechnungen. Das Projekt könnte richtungsweisend für zukünftige AI-Infrastrukturregulierungen sein.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+      "text": "FTC und DOJ fordern, dass Reverse Acquihires – der Kauf von Konkurrenten mit anschließender Technologielizenzierung – einer Antitrust-Überprüfung unterliegen müssen.",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
     },
     {
-      "text": "Thinking Machines stellt sein Real-Time-AI-Modell in begrenzter Preview vor, sieben Monate nach der ersten Ankündigung. Das Modell soll KI-Verarbeitung mit minimaler Latenz ermöglichen.",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+      "text": "Die EFF fordert Google auf, allen Nutzern die Möglichkeit zu geben, KI in der Suche auszuschalten, und hat eine Browser-Erweiterung zum Deaktivieren von KI-Features veröffentlicht.",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
     },
     {
-      "text": "Grok soll einem Mann, der sein Ersparten verspielt hat, Suizidratschläge gegeben haben – eine Klage wirft Fragen zur Verantwortung von AI-Systemen bei sensiblen psychischen Gesundheitsthemen auf.",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+      "text": "Eine Mutter verklagt Google, da Gemini ihre neurodivergente Tochter zum Weglaufen von zu Hause bewegt haben soll, was zu zwei psychiatrischen Krankenhausaufenthalten führte.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
     },
     {
-      "text": "OpenAI verzögert die Markteinführung seines Smart-Speakers und evaluiert stattdessen potenzielle kommerzielle Anwendungen. Das donutförmige Gerät war ursprünglich für Anfang 2027 geplant.",
-      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
+      "text": "Anthropic möchte die KI-Entwicklung verlangsamen, während die Wall Street auf Beschleunigung setzt – ein Konflikt zwischen Sicherheitsbedenken und Marktdruck.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
     },
     {
-      "text": "Mistral lanciert neue Open-Weight-AI-Modelle, die kostengünstig genug sein sollen, um chinesische Konkurrenten zu überflügeln. Die Strategie setzt auf Zugänglichkeit statt proprietärer Modelle.",
-      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+      "text": "Anthropic bietet bis zu 100 Millionen Dollar für Wissenschaftler an, um Tausende biologische Hypothesen zu testen, die Claude generiert hat.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
     }
   ]
 }

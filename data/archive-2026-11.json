@@ -1,5 +1,152 @@
 [
   {
+    "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+    "link": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-11-19T08:00:00.000Z"
+  },
+  {
+    "title": "Microsoft CEO Satya Nadella explains why he asked 60K employees to quit",
+    "link": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-19T00:42:56.000Z"
+  },
+  {
+    "title": "Deploying Daybreak Red",
+    "link": "https://openai.com/business/learn/deploying-daybreak-red",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-11-19T00:00:00.000Z"
+  },
+  {
+    "title": "See PR scans in action",
+    "link": "https://openai.com/business/learn/pr-scans-demo",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-11-19T00:00:00.000Z"
+  },
+  {
+    "title": "Amidst fears of AI cyberattacks, Satya Nadella says lots of critical infrastructure is &#8216;unpatchable&#8217;",
+    "link": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-18T23:45:00.000Z"
+  },
+  {
+    "title": "The nation’s largest school districts consider ditching Google Search",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-18T23:18:35.000Z"
+  },
+  {
+    "title": "Does Nvidia Got This? Interim CEO Colette Kress Says It’s Got This",
+    "link": "https://www.wired.com/story/guys-really-we-got-this/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-18T22:16:23.000Z"
+  },
+  {
+    "title": "Even His Own Officials Don’t Think Trump’s China Trip Will Lead to Progress on AI",
+    "link": "https://www.wired.com/story/administration-officials-dont-think-much-ai-progress-will-come-of-trumps-china-visit/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-18T22:00:00.000Z"
+  },
+  {
+    "title": "Introducing Gemini 4 Neon",
+    "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+    "source": "Google DeepMind",
+    "category": "Research",
+    "pubDate": "2026-11-18T21:35:43.000Z"
+  },
+  {
+    "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+    "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-11-18T19:54:56.000Z"
+  },
+  {
+    "title": "Muse privacy invasions are freaking out Meta staffers, internal chats show",
+    "link": "https://arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-18T19:19:33.000Z"
+  },
+  {
+    "title": "Why your fine-tuning job takes longer than the FLOPs say",
+    "link": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-11-18T18:53:43.000Z"
+  },
+  {
+    "title": "Genie 4 is now available",
+    "link": "https://deepmind.google/blog/genie-4-is-now-available/",
+    "source": "Google DeepMind",
+    "category": "Research",
+    "pubDate": "2026-11-18T18:13:42.000Z"
+  },
+  {
+    "title": "Will Wright&#039;s next simulation will use AI to mine content from your memories",
+    "link": "https://arstechnica.com/gaming/2026/11/will-wrights-next-simulation-will-use-ai-to-mine-content-from-your-memories/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-18T18:10:33.000Z"
+  },
+  {
+    "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
+    "link": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-11-18T15:00:23.000Z"
+  },
+  {
+    "title": "The AI Hype Index: AI is everywhere",
+    "link": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-11-18T14:42:44.000Z"
+  },
+  {
+    "title": "Nvidia isn’t selling any more AI chips to China",
+    "link": "https://www.theverge.com/tech/1036445/nvidia-h200-ai-chips-china-stop-selling",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-18T13:01:05.000Z"
+  },
+  {
+    "title": "Nvidia clarifies when it will — and won&#8217;t —keep financing neoclouds",
+    "link": "https://techcrunch.com/2026/11/18/nvidia-clarifies-when-it-will-and-wont-keep-financing-neoclouds/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-18T13:00:00.000Z"
+  },
+  {
+    "title": "Felicis leads $7.5M bet on Unsiloed AI to make enterprise documents usable by AI agents",
+    "link": "https://techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-18T12:00:00.000Z"
+  },
+  {
+    "title": "India’s Humyn Labs raises $47M to feed U.S. robotics companies the data they need",
+    "link": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-18T11:30:00.000Z"
+  },
+  {
+    "title": "Suno now lets you make AI videos for your AI music",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1036415/suno-visuals-ai-generated-video-images-feature",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-18T11:16:53.000Z"
+  },
+  {
     "title": "This smell startup says its AI nose is as good as a human’s",
     "link": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
     "source": "MIT Tech Review",
