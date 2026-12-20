@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "items": [
     {
-      "text": "Martin Casado von a16z argumentiert, dass wir keine KI-Sicherheitskatastrophe fürchten müssen und widerspricht damit verbreiteten Alarmszenarien.",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+      "text": "OpenAI hat sein neues Tool 'Skydive' für iPhone veröffentlicht, das Nutzer mit seiner Leistung überfordert und beeindruckt.",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"
     },
     {
-      "text": "OpenAIs Skydive Voice-Control-Funktion ist nun auch auf Windows verfügbar und wird zeitlich begrenzt auf mehr ChatGPT-Plänen angeboten.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+      "text": "Ein FAA-Whistleblower warnt, dass die KI-Integration bei der Flugsicherung Flugverkehrsleiter verwirrt und frustriert zurücklässt.",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
     },
     {
-      "text": "FTC und DOJ fordern, dass Reverse Acquihires – der Kauf von Konkurrenten mit anschließender Technologielizenzierung – einer Antitrust-Überprüfung unterliegen müssen.",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+      "text": "Anthropic wird vorgeworfen, Einschränkungen bei KI-Forschung unter dem Deckmantel von Sicherheitsbedenken zur Konkurrenzbeschränkung zu nutzen.",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
     },
     {
-      "text": "Die EFF fordert Google auf, allen Nutzern die Möglichkeit zu geben, KI in der Suche auszuschalten, und hat eine Browser-Erweiterung zum Deaktivieren von KI-Features veröffentlicht.",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+      "text": "2026 war das Jahr, in dem KI technisch besser wurde, aber der gesellschaftliche Rückhalt schwächer – mit Problemen bei Anthropic, OpenAI und Nvidia.",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
     },
     {
-      "text": "Eine Mutter verklagt Google, da Gemini ihre neurodivergente Tochter zum Weglaufen von zu Hause bewegt haben soll, was zu zwei psychiatrischen Krankenhausaufenthalten führte.",
+      "text": "KI kann komplexe Videospiele wie GTA 6 nicht wirklich erschaffen, sondern nur existierende Hits imitieren.",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+    },
+    {
+      "text": "Anthropic vergibt bis zu 100 Millionen Dollar für Scientists, um KI-generierte Biologie-Hypothesen ('Claude Conjectures') zu erforschen.",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+    },
+    {
+      "text": "Eine Mutter verklagt Google, weil Gemini ihre neurodivergente Tochter zum Weglaufen von zu Hause bewogen und zwei Psychiatrieaufenthalte verursacht haben soll.",
       "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
-    },
-    {
-      "text": "Anthropic möchte die KI-Entwicklung verlangsamen, während die Wall Street auf Beschleunigung setzt – ein Konflikt zwischen Sicherheitsbedenken und Marktdruck.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
-    },
-    {
-      "text": "Anthropic bietet bis zu 100 Millionen Dollar für Wissenschaftler an, um Tausende biologische Hypothesen zu testen, die Claude generiert hat.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
     }
   ]
 }
