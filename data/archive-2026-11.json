@@ -1,5 +1,124 @@
 [
   {
+    "title": "ClawDOS – An AI coding agent for DOS",
+    "link": "http://ricapar.net/ClawDOS/",
+    "source": "Hacker News AI",
+    "category": "Community",
+    "pubDate": "2026-11-21T05:38:01.000Z"
+  },
+  {
+    "title": "Cops Are Pushing Extremely Corny ‘Grand Theft Auto 6’ Slop",
+    "link": "https://www.wired.com/story/cops-are-being-extremely-corny-about-gta-vi/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-20T23:24:02.000Z"
+  },
+  {
+    "title": "Google rolls out new search homepage with AI chat history and no search button",
+    "link": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-20T21:58:29.000Z"
+  },
+  {
+    "title": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
+    "link": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-20T21:47:10.000Z"
+  },
+  {
+    "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
+    "link": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-20T20:59:08.000Z"
+  },
+  {
+    "title": "Daniel Ek backs AI researcher&#8217;s fusion power startup. Here&#8217;s what they&#8217;re building.",
+    "link": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-20T19:53:41.000Z"
+  },
+  {
+    "title": "Jensen Huang’s ‘Lying’ Alarmed Nvidia Board Ahead of His Resignation",
+    "link": "https://www.wired.com/story/jensen-huangs-lying-alarmed-nvidia-board-ahead-of-his-resignation/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-20T19:52:21.000Z"
+  },
+  {
+    "title": "AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too",
+    "link": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-20T19:32:08.000Z"
+  },
+  {
+    "title": "Trump threatens ‘tremendous tax’ for moving AI data centers outside the US",
+    "link": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-20T18:50:19.000Z"
+  },
+  {
+    "title": "The most misunderstood graph in AI just got a major update",
+    "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-11-20T18:15:15.000Z"
+  },
+  {
+    "title": "Chips can survive the space environment — can their financing?",
+    "link": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-20T17:40:01.000Z"
+  },
+  {
+    "title": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-20T16:34:13.000Z"
+  },
+  {
+    "title": "The week everything fell apart",
+    "link": "https://www.theverge.com/podcast/1038419/outage-outlook-ground-stop-tech-failure-vergecast",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-20T14:06:59.000Z"
+  },
+  {
+    "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
+    "link": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
+    "source": "Hacker News AI",
+    "category": "Community",
+    "pubDate": "2026-11-20T13:29:59.000Z"
+  },
+  {
+    "title": "Signal is blocking Gemini and Siri AI from reading your screen",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-20T12:30:47.000Z"
+  },
+  {
+    "title": "Muse Is Unleashing a World of Pettiness on Instagram",
+    "link": "https://www.wired.com/story/muse-is-unleashing-a-world-of-pettiness-on-instagram/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-20T12:00:00.000Z"
+  },
+  {
+    "title": "Regular Tech Bros Are Worried About Honeypots",
+    "link": "https://www.wired.com/story/regular-tech-bros-are-worried-about-honeypots/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-20T11:00:00.000Z"
+  },
+  {
     "title": "Combatting adversarial distillation",
     "link": "https://openai.com/index/combatting-adversarial-distillation",
     "source": "OpenAI",
