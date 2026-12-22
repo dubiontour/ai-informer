@@ -1,5 +1,61 @@
 [
   {
+    "title": "Banks Have Had It Up to Here With Your AI Agent",
+    "link": "https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-22T11:00:00.000Z"
+  },
+  {
+    "title": "Perplexity and Intelligence",
+    "link": "https://openai.com/index/perplexity-and-intelligence",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
+    "link": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-21T21:37:10.000Z"
+  },
+  {
+    "title": "A tale of two Nvidias",
+    "link": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-21T21:07:42.000Z"
+  },
+  {
+    "title": "The UN fails to agree on rules regulating ‘killer robots’",
+    "link": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-21T20:03:37.000Z"
+  },
+  {
+    "title": "Here are the top AI agents that can live in your text messages",
+    "link": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-21T17:00:00.000Z"
+  },
+  {
+    "title": "Can Anthropic afford to put safety first?",
+    "link": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-21T15:00:00.000Z"
+  },
+  {
+    "title": "The Outages Are Just Getting Started",
+    "link": "https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-21T13:00:00.000Z"
+  },
+  {
     "title": "ClawDOS – An AI coding agent for DOS",
     "link": "http://ricapar.net/ClawDOS/",
     "source": "Hacker News AI",

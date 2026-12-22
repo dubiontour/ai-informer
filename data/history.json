@@ -1,5 +1,117 @@
 [
   {
+    "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+    "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-22T11:00:00.000Z"
+  },
+  {
+    "title": "Meta Muses can now talk to each other",
+    "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-22T10:41:22.000Z"
+  },
+  {
+    "title": "AI in science: 5 existential questions, answered",
+    "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-12-22T10:00:00.000Z"
+  },
+  {
+    "title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-21T23:05:26.000Z"
+  },
+  {
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-21T21:55:48.000Z"
+  },
+  {
+    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+    "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-21T21:52:38.000Z"
+  },
+  {
+    "title": "Vibe coders take on Strava&#039;s $80 \"Year in Sport\" paywall",
+    "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-12-21T21:44:38.000Z"
+  },
+  {
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-21T21:35:40.000Z"
+  },
+  {
+    "title": "When AI can outthink us, what still makes humans special?",
+    "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-12-21T21:08:03.000Z"
+  },
+  {
+    "title": "Robots build solar farms as US solar power growth faces labor shortage",
+    "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-12-21T20:29:59.000Z"
+  },
+  {
+    "title": "Google blames &#8216;editorial lapse&#8217; for deleted blog post on AI search and traffic declines",
+    "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-21T20:14:47.000Z"
+  },
+  {
+    "title": "Why biologists sense an AI reckoning ahead",
+    "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-12-21T19:26:41.000Z"
+  },
+  {
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-21T19:00:00.000Z"
+  },
+  {
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-12-21T18:12:39.000Z"
+  },
+  {
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-12-21T17:08:49.000Z"
+  },
+  {
+    "title": "Introducing OpenAI Voyager",
+    "link": "https://openai.com/index/voyager",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-12-21T14:00:00.000Z"
+  },
+  {
     "title": "“The answer is no”: What comes next after Americans voted against data centers?",
     "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
     "source": "Ars Technica AI",
@@ -26,6 +138,20 @@
     "source": "Wired AI",
     "category": "News",
     "pubDate": "2026-12-21T11:00:00.000Z"
+  },
+  {
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "link": "https://openai.com/index/gpt-ada-physics",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-12-21T06:00:00.000Z"
+  },
+  {
+    "title": "The next generation of game development",
+    "link": "https://openai.com/index/next-generation-game-development",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-12-21T05:44:00.000Z"
   },
   {
     "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -2686,61 +2812,5 @@
     "source": "The Verge AI",
     "category": "News",
     "pubDate": "2026-11-22T13:00:00.000Z"
-  },
-  {
-    "title": "Banks Have Had It Up to Here With Your AI Agent",
-    "link": "https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-22T11:00:00.000Z"
-  },
-  {
-    "title": "Perplexity and Intelligence",
-    "link": "https://openai.com/index/perplexity-and-intelligence",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-22T00:00:00.000Z"
-  },
-  {
-    "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-    "link": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-21T21:37:10.000Z"
-  },
-  {
-    "title": "A tale of two Nvidias",
-    "link": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-21T21:07:42.000Z"
-  },
-  {
-    "title": "The UN fails to agree on rules regulating ‘killer robots’",
-    "link": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-21T20:03:37.000Z"
-  },
-  {
-    "title": "Here are the top AI agents that can live in your text messages",
-    "link": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-21T17:00:00.000Z"
-  },
-  {
-    "title": "Can Anthropic afford to put safety first?",
-    "link": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-21T15:00:00.000Z"
-  },
-  {
-    "title": "The Outages Are Just Getting Started",
-    "link": "https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-21T13:00:00.000Z"
   }
 ]
