@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "items": [
     {
-      "text": "Hollywoodaudienzen lehnen KI-generierte Inhalte ab und Studios sollten auf diese Signale hören. Die Skepsis gegenüber AI-produziertem Content wächst in der Filmbranche.",
-      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/"
+      "text": "Immortal Protocols hat ein $99-Telefon mit einem neuen vibecodierten Betriebssystem entwickelt, das eine Alternative zu iOS, Android und Linux bietet.",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
     },
     {
-      "text": "Meta ermöglicht seinen Muse-Agenten nun, miteinander zu kommunizieren und an gemeinsamen Zielen zusammenzuarbeiten. Die KI-Agenten können sich in gemeinsamen Räumen austauschen.",
-      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+      "text": "Cloudflare hat stillschweigend eine Aussage von seiner Responsible-AI-Seite entfernt, dass es keine LLMs mit Kundendaten trainiert – das Unternehmen trainiert nun eigene Modelle.",
+      "url": "https://news.ycombinator.com/item?id=51016411"
     },
     {
-      "text": "Der Kongress verabschiedete drei Gesetzesentwürfe zur Beschränkung des Exports fortgeschrittener AI-Chips an China nach dem Nvidia-Skandal. Die Maßnahmen sollen nationale Sicherheitsrisiken minimieren.",
-      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+      "text": "Grammarly einigt sich in einer Klage von Autoren, die behaupteten, dass die KI-Funktion 'Expert Review' ohne Genehmigung Namen von Journalisten und Experten verwendete.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
     },
     {
-      "text": "Microsoft-CEO kritisiert AI-Labs dafür, Cybersicherheitskrisen zu schaffen und gleichzeitig davon zu profitieren. Er prangert das Geschäftsmodell an, das Sicherheitslücken ausnutzt.",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+      "text": "OpenAI veröffentlicht GPT-6.3 Astra für ChatGPT for Financial Services mit verbessertem finanziellen Reasoning und intelligenter Datenintegration.",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
     },
     {
-      "text": "OpenAI lockert Einschränkungen für seine Modelle für Cybersicherheitsprofis. Fachleute erhalten erweiterte Zugriffsrechte zur Verbesserung von Sicherheitsmaßnahmen.",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+      "text": "Cognition bringt seinen KI-Coding-Agent Devin auf iPhone und iPad und erweitert damit den Zugang zu fortgeschrittenen Entwicklertools.",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
     },
     {
-      "text": "Roboter bauen Solaranlagen in den USA und lindern damit Arbeitskräftemangel. Ein Robot kann bis zu 600 Solarpanels pro Tag installieren und die Produktivität um 2,5x erhöhen.",
-      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/"
+      "text": "Mathematiker fordern OpenAI auf, Transparenz über die Funktionsweise ihrer Modelle zu zeigen und zweifeln daran, dass KI-Unternehmen ihre eigenen Systeme verstehen.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
     },
     {
-      "text": "Anthropic führt neue KI-Modelle mit kontroversen Einschränkungen für AI-Forschung ein. Der Cofounder räumte ein, dass dieser Ansatz bei der Community unbeliebt sein wird.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+      "text": "Der Kongress verabschiedet einstimmig ein umfassendes Paket von KI-Chip-Exportkontrollen gegen China und gefährdet damit Trumps Handelsabkommen.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
     }
   ]
 }

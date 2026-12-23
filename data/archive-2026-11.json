@@ -1,5 +1,54 @@
 [
   {
+    "title": "Meta Muse can do your Black Friday shopping at Walmart",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-23T11:00:00.000Z"
+  },
+  {
+    "title": "States Sue SpaceX Over Grok Deepfakes",
+    "link": "https://www.wired.com/story/states-sue-spacex-over-grok-deepfakes/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-23T11:00:00.000Z"
+  },
+  {
+    "title": "Connected intelligence for in-house legal",
+    "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-11-23T08:00:00.000Z"
+  },
+  {
+    "title": "Richpanel helps companies automate 50% of support in 30 days",
+    "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-11-23T08:00:00.000Z"
+  },
+  {
+    "title": "How to build and maintain an agentic evaluation",
+    "link": "https://huggingface.co/blog/agentic-evals",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-11-23T00:00:00.000Z"
+  },
+  {
+    "title": "We haven’t seen the last of the major tech outages",
+    "link": "https://www.theverge.com/tech/1039851/major-tech-outages",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-22T22:48:02.000Z"
+  },
+  {
+    "title": "The vibe-coding revolution is coming to all the gadgets",
+    "link": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-22T13:00:00.000Z"
+  },
+  {
     "title": "Banks Have Had It Up to Here With Your AI Agent",
     "link": "https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/",
     "source": "Wired AI",
