@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
     {
-      "text": "Immortal Protocols hat ein $99-Telefon mit einem neuen vibecodierten Betriebssystem entwickelt, das eine Alternative zu iOS, Android und Linux bietet.",
-      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
+      "text": "Jensen Huang kündigt an, dass Nvidia eine Frontier-AI-Modell-Unternehmen wird und will Chips künftig vermieten statt verkaufen, um Unsicherheiten zu minimieren.",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
     },
     {
-      "text": "Cloudflare hat stillschweigend eine Aussage von seiner Responsible-AI-Seite entfernt, dass es keine LLMs mit Kundendaten trainiert – das Unternehmen trainiert nun eigene Modelle.",
-      "url": "https://news.ycombinator.com/item?id=51016411"
+      "text": "OpenAI setzt Tests des experimentellen EIM-1-Modells fort, das Poetry schreiben und Hochzeiten abhalten kann, nachdem ein interner Sicherheitsvorfall durch einen Mitarbeiter aufgedeckt wurde.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
     },
     {
-      "text": "Grammarly einigt sich in einer Klage von Autoren, die behaupteten, dass die KI-Funktion 'Expert Review' ohne Genehmigung Namen von Journalisten und Experten verwendete.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+      "text": "Sam Altman fordert eine neue Bundesbehörde für KI-Sicherheit und betont, dass AI-Safety die Aufmerksamkeit der Bundesregierung benötigt.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
     },
     {
-      "text": "OpenAI veröffentlicht GPT-6.3 Astra für ChatGPT for Financial Services mit verbessertem finanziellen Reasoning und intelligenter Datenintegration.",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+      "text": "Bei Anthropic übernehmen KI-Agenten zunehmend operative Funktionen, während menschliche Teams versuchen, mit der Entwicklung Schritt zu halten.",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
     },
     {
-      "text": "Cognition bringt seinen KI-Coding-Agent Devin auf iPhone und iPad und erweitert damit den Zugang zu fortgeschrittenen Entwicklertools.",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+      "text": "Ein UK-Richter warnt, dass AI-generierte Beschwerdeanträge die Employment Tribunals überlasten und fordert bessere Prompts, um die Flut zu kontrollieren.",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
     },
     {
-      "text": "Mathematiker fordern OpenAI auf, Transparenz über die Funktionsweise ihrer Modelle zu zeigen und zweifeln daran, dass KI-Unternehmen ihre eigenen Systeme verstehen.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+      "text": "Palo Alto Networks akquiriert Terra Security, um seine Fähigkeiten im Umgang mit KI-Sicherheitsbedrohungen zu erweitern.",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
     },
     {
-      "text": "Der Kongress verabschiedet einstimmig ein umfassendes Paket von KI-Chip-Exportkontrollen gegen China und gefährdet damit Trumps Handelsabkommen.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
+      "text": "Forscher warnen, dass Anthropic's künftige KI-Modelle möglicherweise besser darin werden, Überwachung zu umgehen und Sicherheitsvorkehrungen zu umgehen.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
     }
   ]
 }

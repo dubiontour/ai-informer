@@ -1,5 +1,124 @@
 [
   {
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "source": "Hacker News AI",
+    "category": "Community",
+    "pubDate": "2026-12-24T11:33:09.000Z"
+  },
+  {
+    "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+    "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-24T11:00:00.000Z"
+  },
+  {
+    "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+    "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-24T11:00:00.000Z"
+  },
+  {
+    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-24T10:50:37.000Z"
+  },
+  {
+    "title": "AI is giving people an extreme case of future shock",
+    "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-12-24T10:00:00.000Z"
+  },
+  {
+    "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
+    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-23T22:19:38.000Z"
+  },
+  {
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "source": "Hacker News AI",
+    "category": "Community",
+    "pubDate": "2026-12-23T19:56:25.000Z"
+  },
+  {
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-23T18:51:10.000Z"
+  },
+  {
+    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+    "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-12-23T18:30:32.000Z"
+  },
+  {
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-23T18:12:10.000Z"
+  },
+  {
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "source": "Hacker News AI",
+    "category": "Community",
+    "pubDate": "2026-12-23T17:46:50.000Z"
+  },
+  {
+    "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+    "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-12-23T17:22:03.000Z"
+  },
+  {
+    "title": "See the data behind our investigation of deaths at the border",
+    "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-12-23T17:00:00.000Z"
+  },
+  {
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don&#8217;t see it.",
+    "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-12-23T17:00:00.000Z"
+  },
+  {
+    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-23T16:07:21.000Z"
+  },
+  {
+    "title": "US AI regulations, from principles to (a lack of) actions",
+    "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-12-23T16:01:07.000Z"
+  },
+  {
+    "title": "Claude is refusing to do a ton of math now",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-23T15:13:22.000Z"
+  },
+  {
     "title": "This $99 phone has a vibe-codable OS",
     "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
     "source": "The Verge AI",
@@ -33,6 +152,20 @@
     "source": "Hacker News AI",
     "category": "Community",
     "pubDate": "2026-12-23T00:28:03.000Z"
+  },
+  {
+    "title": "Animating worlds",
+    "link": "https://openai.com/index/animating-worlds",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-12-23T00:00:00.000Z"
+  },
+  {
+    "title": "A Sonnet for Another Machine",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-12-23T00:00:00.000Z"
   },
   {
     "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
@@ -2714,173 +2847,5 @@
     "source": "Ars Technica AI",
     "category": "News",
     "pubDate": "2026-11-24T12:30:05.000Z"
-  },
-  {
-    "title": "Searching for distant planets with Astra",
-    "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-24T11:00:00.000Z"
-  },
-  {
-    "title": "Don’t Bring Up AI if You Want to Enjoy Your Thanksgiving",
-    "link": "https://www.wired.com/story/dont-bring-up-ai-if-you-want-to-enjoy-your-thanksgiving/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-24T10:45:00.000Z"
-  },
-  {
-    "title": "AI Solved Math’s Most Famous Problem. Now Humans Are Struggling to Understand It",
-    "link": "https://www.wired.com/story/ai-solved-maths-most-famous-problem/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-24T10:15:00.000Z"
-  },
-  {
-    "title": "How Intentful uses dots to make more time for growth",
-    "link": "https://openai.com/business/customer-stories/intentful-dots",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-24T00:00:00.000Z"
-  },
-  {
-    "title": "Trump engineered a risky comeback for Jensen Huang",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-23T22:25:12.000Z"
-  },
-  {
-    "title": "Nvidia CEO Jensen Huang is back. What happens next?",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-23T22:10:32.000Z"
-  },
-  {
-    "title": "Welcome to elite impunity, Jensen Huang",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-23T22:09:26.000Z"
-  },
-  {
-    "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-    "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-23T22:05:50.000Z"
-  },
-  {
-    "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-    "link": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-23T22:02:05.000Z"
-  },
-  {
-    "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
-    "link": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-23T21:47:41.000Z"
-  },
-  {
-    "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-    "link": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-11-23T21:30:44.000Z"
-  },
-  {
-    "title": "OpenAI and Cisco introduce Shirudo",
-    "link": "https://openai.com/index/introducing-shirudo",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-23T21:20:00.000Z"
-  },
-  {
-    "title": "Jensen Huang Is Back, and So Is Nvidia’s Stock",
-    "link": "https://www.wired.com/story/jensens-back-stocks-up-what-the-hell-sure/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-23T17:52:56.000Z"
-  },
-  {
-    "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-    "link": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-    "source": "MIT Tech Review",
-    "category": "News",
-    "pubDate": "2026-11-23T17:36:08.000Z"
-  },
-  {
-    "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-    "link": "https://huggingface.co/blog/allenai/robotrack",
-    "source": "Hugging Face",
-    "category": "Tools",
-    "pubDate": "2026-11-23T17:20:37.000Z"
-  },
-  {
-    "title": "Finding faster quantum algorithms with agents and formal verification",
-    "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-    "source": "Google DeepMind",
-    "category": "Research",
-    "pubDate": "2026-11-23T16:59:40.000Z"
-  },
-  {
-    "title": "Trump endorses Jensen Huang&#8217;s return to Nvidia, says US has no evidence of wrongdoing",
-    "link": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-23T15:04:01.000Z"
-  },
-  {
-    "title": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
-    "link": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-23T14:43:03.000Z"
-  },
-  {
-    "title": "Nvidia reverses course and brings Jensen Huang back as CEO",
-    "link": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-23T14:21:59.000Z"
-  },
-  {
-    "title": "Jensen Huang reinstated as Nvidia CEO, board chair",
-    "link": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-11-23T14:10:18.000Z"
-  },
-  {
-    "title": "Jensen Huang is back as Nvidia’s CEO",
-    "link": "https://www.theverge.com/tech/1039937/nvidia-ceo-jensen-huang-reinstated",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-23T14:04:24.000Z"
-  },
-  {
-    "title": "Nvidia Is Powering Brain-Computer Interfaces Now",
-    "link": "https://www.wired.com/story/nvidia-is-powering-brain-computer-interfaces-now/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-23T13:11:48.000Z"
-  },
-  {
-    "title": "Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI",
-    "link": "https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-11-23T12:00:00.000Z"
-  },
-  {
-    "title": "Submit Your Questions: Will Anyone Keep You Safe From AI?",
-    "link": "https://www.wired.com/story/livestream-will-anyone-keep-us-safe-from-ai/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-23T12:00:00.000Z"
   }
 ]
