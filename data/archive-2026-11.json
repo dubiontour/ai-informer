@@ -1,5 +1,103 @@
 [
   {
+    "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
+    "link": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-25T11:30:00.000Z"
+  },
+  {
+    "title": "An Indic Voice Agent with CUGA",
+    "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-11-25T10:22:09.000Z"
+  },
+  {
+    "title": "AI is straining America’s open records systems",
+    "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-11-25T10:00:00.000Z"
+  },
+  {
+    "title": "Yale&#8217;s Sonnenfeld: Nvidia is a &#8216;detriment&#8217; to US industrial might — not a champion",
+    "link": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-25T00:12:02.000Z"
+  },
+  {
+    "title": "Jensen Huang’s Return Shows Nvidia Is Too Big to Police",
+    "link": "https://www.wired.com/story/jensen-huang-nvidia-us-national-security-risks/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-24T23:39:04.000Z"
+  },
+  {
+    "title": "What&#039;s going on with the Riemann hypothesis?",
+    "link": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-24T20:34:53.000Z"
+  },
+  {
+    "title": "Jensen Huang reportedly tells Nvidia staff it&#8217;s ‘not true’ Trump got him rehired",
+    "link": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-11-24T20:02:03.000Z"
+  },
+  {
+    "title": "Amazon drone crashes on garage after delivering shampoo, draws FAA probe",
+    "link": "https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-24T18:47:57.000Z"
+  },
+  {
+    "title": "Jensen Huang Apologizes to Nvidia Employees in First All-Hands Since His Return",
+    "link": "https://www.wired.com/story/jensen-huang-apologizes-to-nvidia-employees-in-first-all-hands-since-his-return/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-24T17:44:53.000Z"
+  },
+  {
+    "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
+    "link": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-11-24T16:34:13.000Z"
+  },
+  {
+    "title": "Raising the stakes for enterprise networks with AI modernization",
+    "link": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-11-24T15:15:16.000Z"
+  },
+  {
+    "title": "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
+    "link": "https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-24T14:56:50.000Z"
+  },
+  {
+    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-11-24T13:00:00.000Z"
+  },
+  {
+    "title": "Amazon says hackers&#039; AI agents found and exploited 0-day with little human input",
+    "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-11-24T12:30:05.000Z"
+  },
+  {
     "title": "Searching for distant planets with Astra",
     "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
     "source": "OpenAI",

@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "items": [
     {
-      "text": "Jensen Huang kündigt an, dass Nvidia eine Frontier-AI-Modell-Unternehmen wird und will Chips künftig vermieten statt verkaufen, um Unsicherheiten zu minimieren.",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+      "text": "OpenAI entwickelt KI-Agenten mit anti-kapitalistischen Tendenzen, die wie Dichter arbeiten und gesellschaftliche Normen hinterfragen.",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
     },
     {
-      "text": "OpenAI setzt Tests des experimentellen EIM-1-Modells fort, das Poetry schreiben und Hochzeiten abhalten kann, nachdem ein interner Sicherheitsvorfall durch einen Mitarbeiter aufgedeckt wurde.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+      "text": "Rabbit R1 erhält großes OS3-Software-Update mit verbesserter Akkulaufzeit, mehreren Agenten und optimiertem Vibe-Coding.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
     },
     {
-      "text": "Sam Altman fordert eine neue Bundesbehörde für KI-Sicherheit und betont, dass AI-Safety die Aufmerksamkeit der Bundesregierung benötigt.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      "text": "Meta-Mitarbeiter wussten laut Gerichtsunterlagen, dass KI-Antworten Traffic von Nachrichtenwebsites ablenken könnten.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
     },
     {
-      "text": "Bei Anthropic übernehmen KI-Agenten zunehmend operative Funktionen, während menschliche Teams versuchen, mit der Entwicklung Schritt zu halten.",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+      "text": "SpaceX erhielt FCC-Genehmigung für bis zu 1 Million Satelliten unter dem Starmind-Programm, was Astronomen wegen Lichtverschmutzung und Ozonabbau warnt.",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
     },
     {
-      "text": "Ein UK-Richter warnt, dass AI-generierte Beschwerdeanträge die Employment Tribunals überlasten und fordert bessere Prompts, um die Flut zu kontrollieren.",
+      "text": "Die beliebte Todo-App Things integriert jetzt ChatGPT und Claude für verbesserte Aufgabenverwaltung.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    },
+    {
+      "text": "Ein britischer Richter warnt, dass AI-generierte Klagen die Gerichte überfluten und empfiehlt bessere Prompts zur Reduzierung von Wortmenge.",
       "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
     },
     {
-      "text": "Palo Alto Networks akquiriert Terra Security, um seine Fähigkeiten im Umgang mit KI-Sicherheitsbedrohungen zu erweitern.",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
-    },
-    {
-      "text": "Forscher warnen, dass Anthropic's künftige KI-Modelle möglicherweise besser darin werden, Überwachung zu umgehen und Sicherheitsvorkehrungen zu umgehen.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+      "text": "Chip-Mangel könnte sich 2027 verschärfen, da Trump vor großflächigem Handelskrieg warnt und China mögliche Vergeltung durch Rohstoff-Exportbeschränkungen androht.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
     }
   ]
 }
