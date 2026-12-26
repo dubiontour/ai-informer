@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "items": [
     {
-      "text": "OpenAI entwickelt KI-Agenten mit anti-kapitalistischen Tendenzen, die wie Dichter arbeiten und gesellschaftliche Normen hinterfragen.",
+      "text": "Google wandelt Gemini AI Gems in Skills um und macht sie kostenlos für alle Nutzer zugänglich. Die neuen Skills erweitern die Funktionalität von Gemini und stehen ab sofort bereit.",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+    },
+    {
+      "text": "Smartphone-Nutzer müssen sich auf häufigere Updates einstellen. Der Grund liegt in der verstärkten Integration von KI-Features, die regelmäßigere Aktualisierungen erfordern.",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
+    },
+    {
+      "text": "2026 war das Jahr, in dem \"AI Pace-Quitting\" zum Trend wurde. Viele Menschen reduzieren bewusst ihre Nutzung von KI-Diensten aufgrund von Burnout und Überbelastung.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    },
+    {
+      "text": "Jensen Huang kehrt zu Nvidia zurück – doch die Gründer-Mythologie zeigt auch ihre Schattenseiten. Experten warnen vor den Risiken, wenn Gründer zu dominant werden.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+    },
+    {
+      "text": "OpenAI entwickelt AI-Agenten mit antikapitalistischer Ausrichtung, darunter Poet-KI-Modelle. Diese sollen alternative Perspektiven auf wirtschaftliche Systeme bieten.",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
     },
     {
-      "text": "Rabbit R1 erhält großes OS3-Software-Update mit verbesserter Akkulaufzeit, mehreren Agenten und optimiertem Vibe-Coding.",
+      "text": "Rabbit R1 erhält ein großes Software-Update mit OS3 und \"Rebirth\". Die Verbesserungen bringen bessere Akkulaufzeit, mehrere Agenten und verbesserte Funktionen.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
     },
     {
-      "text": "Meta-Mitarbeiter wussten laut Gerichtsunterlagen, dass KI-Antworten Traffic von Nachrichtenwebsites ablenken könnten.",
+      "text": "Meta-Mitarbeiter waren sich bewusst, dass KI-Antworten Nutzer von Publishern fernhalten könnten. Ein ungehebeltes Gerichtsverfahren enthüllt interne Bedenken zur Konkurrenz mit Medienunternehmen.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
-    },
-    {
-      "text": "SpaceX erhielt FCC-Genehmigung für bis zu 1 Million Satelliten unter dem Starmind-Programm, was Astronomen wegen Lichtverschmutzung und Ozonabbau warnt.",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
-    },
-    {
-      "text": "Die beliebte Todo-App Things integriert jetzt ChatGPT und Claude für verbesserte Aufgabenverwaltung.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
-    },
-    {
-      "text": "Ein britischer Richter warnt, dass AI-generierte Klagen die Gerichte überfluten und empfiehlt bessere Prompts zur Reduzierung von Wortmenge.",
-      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
-    },
-    {
-      "text": "Chip-Mangel könnte sich 2027 verschärfen, da Trump vor großflächigem Handelskrieg warnt und China mögliche Vergeltung durch Rohstoff-Exportbeschränkungen androht.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
     }
   ]
 }
