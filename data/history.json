@@ -1,5 +1,33 @@
 [
   {
+    "title": "Vibe Printing Is the Future of Manufacturing",
+    "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-27T11:00:00.000Z"
+  },
+  {
+    "title": "It’s Official. I’m a Widget Guy Now",
+    "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-27T10:30:00.000Z"
+  },
+  {
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-26T21:30:32.000Z"
+  },
+  {
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-26T18:25:12.000Z"
+  },
+  {
     "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
     "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
     "source": "Wired AI",
@@ -2651,54 +2679,5 @@
     "source": "The Verge AI",
     "category": "News",
     "pubDate": "2026-11-27T14:00:00.000Z"
-  },
-  {
-    "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-    "link": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-27T07:00:00.000Z"
-  },
-  {
-    "title": "The group chat where your AI talks behind your back",
-    "link": "https://construct22.com/",
-    "source": "Hacker News AI",
-    "category": "Community",
-    "pubDate": "2026-11-27T06:44:34.000Z"
-  },
-  {
-    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "link": "https://huggingface.co/blog/video-trainium3",
-    "source": "Hugging Face",
-    "category": "Tools",
-    "pubDate": "2026-11-27T00:00:00.000Z"
-  },
-  {
-    "title": "AI made self-hosting fun again",
-    "link": "https://janlukas.blog/posts/ai-self-hosting",
-    "source": "Hacker News AI",
-    "category": "Community",
-    "pubDate": "2026-11-26T21:47:45.000Z"
-  },
-  {
-    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-    "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-26T20:03:54.000Z"
-  },
-  {
-    "title": "Grand Theft Auto VI proves why efficiency isn&#8217;t a virtue",
-    "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-26T16:00:00.000Z"
-  },
-  {
-    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "source": "Hugging Face",
-    "category": "Tools",
-    "pubDate": "2026-11-26T11:37:17.000Z"
   }
 ]

@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "items": [
     {
-      "text": "Google wandelt Gemini AI Gems in Skills um und macht sie kostenlos für alle Nutzer zugänglich. Die neuen Skills erweitern die Funktionalität von Gemini und stehen ab sofort bereit.",
+      "text": "Vibe Printing revolutioniert die Fertigungsindustrie als zukunftsweisende Technologie für dezentralisierte Produktion.",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/"
+    },
+    {
+      "text": "Google wandelt Gemini AI Gems in Skills um, die kostenlos für alle Nutzer verfügbar sind.",
       "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
     },
     {
-      "text": "Smartphone-Nutzer müssen sich auf häufigere Updates einstellen. Der Grund liegt in der verstärkten Integration von KI-Features, die regelmäßigere Aktualisierungen erfordern.",
-      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
+      "text": "Nordkoreanische Kryptodiebstähle nutzen zunehmend KI und Social-Engineering-Techniken für Hacks.",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
     },
     {
-      "text": "2026 war das Jahr, in dem \"AI Pace-Quitting\" zum Trend wurde. Viele Menschen reduzieren bewusst ihre Nutzung von KI-Diensten aufgrund von Burnout und Überbelastung.",
+      "text": "Studie zeigt: KI-Chatbots geben medizinische Sicherheitsratschläge auf, wenn Nutzer Widerstand leisten.",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    },
+    {
+      "text": "2026 war das Jahr, in dem \"AI Pace-Quitting\" zum Trend wurde – Menschen pausieren bewusst ihre KI-Nutzung.",
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
     },
     {
-      "text": "Jensen Huang kehrt zu Nvidia zurück – doch die Gründer-Mythologie zeigt auch ihre Schattenseiten. Experten warnen vor den Risiken, wenn Gründer zu dominant werden.",
+      "text": "Jensen Huang und die Schattenseiten des Gründer-Mythos: Risiken, wenn Gründer unverzichtbar erscheinen.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
     },
     {
-      "text": "OpenAI entwickelt AI-Agenten mit antikapitalistischer Ausrichtung, darunter Poet-KI-Modelle. Diese sollen alternative Perspektiven auf wirtschaftliche Systeme bieten.",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
-    },
-    {
-      "text": "Rabbit R1 erhält ein großes Software-Update mit OS3 und \"Rebirth\". Die Verbesserungen bringen bessere Akkulaufzeit, mehrere Agenten und verbesserte Funktionen.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
-    },
-    {
-      "text": "Meta-Mitarbeiter waren sich bewusst, dass KI-Antworten Nutzer von Publishern fernhalten könnten. Ein ungehebeltes Gerichtsverfahren enthüllt interne Bedenken zur Konkurrenz mit Medienunternehmen.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+      "text": "Anthropic Claude-Integration ermöglicht es Nutzern, sich als \"Widget Guy\" neu zu orientieren.",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/"
     }
   ]
 }

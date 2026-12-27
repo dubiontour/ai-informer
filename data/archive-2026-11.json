@@ -1,5 +1,54 @@
 [
   {
+    "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
+    "link": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-27T07:00:00.000Z"
+  },
+  {
+    "title": "The group chat where your AI talks behind your back",
+    "link": "https://construct22.com/",
+    "source": "Hacker News AI",
+    "category": "Community",
+    "pubDate": "2026-11-27T06:44:34.000Z"
+  },
+  {
+    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+    "link": "https://huggingface.co/blog/video-trainium3",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-11-27T00:00:00.000Z"
+  },
+  {
+    "title": "AI made self-hosting fun again",
+    "link": "https://janlukas.blog/posts/ai-self-hosting",
+    "source": "Hacker News AI",
+    "category": "Community",
+    "pubDate": "2026-11-26T21:47:45.000Z"
+  },
+  {
+    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+    "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-26T20:03:54.000Z"
+  },
+  {
+    "title": "Grand Theft Auto VI proves why efficiency isn&#8217;t a virtue",
+    "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-11-26T16:00:00.000Z"
+  },
+  {
+    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+    "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "source": "Hugging Face",
+    "category": "Tools",
+    "pubDate": "2026-11-26T11:37:17.000Z"
+  },
+  {
     "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
     "link": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
     "source": "Wired AI",
