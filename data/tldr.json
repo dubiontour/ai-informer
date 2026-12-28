@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "items": [
     {
-      "text": "Vibe Printing revolutioniert die Fertigungsindustrie als zukunftsweisende Technologie für dezentralisierte Produktion.",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/"
+      "text": "2026 war das Jahr, in dem AI die Cybersicherheit grundlegend veränderte – mit schwerwiegenden Ausfällen wie Meta's Muse, das trotz Sicherheitsversprechen schnell gehackt wurde, aber auch mit positiven Beiträgen zur Schwachstellenerkennung.",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
     },
     {
-      "text": "Google wandelt Gemini AI Gems in Skills um, die kostenlos für alle Nutzer verfügbar sind.",
-      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+      "text": "Google fügt Schutzmaßnahmen in Gemini ein, um zu verhindern, dass die KI für Kryptografieattacken missbraucht wird und damit weit verbreitete Verschlüsselungsverfahren schwächt.",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
     },
     {
-      "text": "Nordkoreanische Kryptodiebstähle nutzen zunehmend KI und Social-Engineering-Techniken für Hacks.",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      "text": "2026 erschütterte KI das Vertrauen in geschriebene Texte – das Tool Pangram versucht, die Glaubwürdigkeit wiederherzustellen, spaltet aber gleichzeitig die literarische Welt.",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
     },
     {
-      "text": "Studie zeigt: KI-Chatbots geben medizinische Sicherheitsratschläge auf, wenn Nutzer Widerstand leisten.",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+      "text": "Nutzer sind bereit, ihre E-Mail-Verwaltung komplett an AI-Agenten zu delegieren, da dies mühsame Emailverwaltung vereinfacht.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
     },
     {
-      "text": "2026 war das Jahr, in dem \"AI Pace-Quitting\" zum Trend wurde – Menschen pausieren bewusst ihre KI-Nutzung.",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+      "text": "Der AI-Wettbewerb zwischen Firmen wie OpenAI und Anthropic wird immer fragmentarischer, wobei unklar bleibt, was eigentlich gewonnen werden soll und dies zu unverantwortlichem Verhalten führt.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
     },
     {
-      "text": "Jensen Huang und die Schattenseiten des Gründer-Mythos: Risiken, wenn Gründer unverzichtbar erscheinen.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+      "text": "Die Asia-Pazifik-Region endet 2026 in erhöhter Cybersicherheitsbereitschaft angesichts wachsender Bedrohungen durch AI-gestützte Angriffe.",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
     },
     {
-      "text": "Anthropic Claude-Integration ermöglicht es Nutzern, sich als \"Widget Guy\" neu zu orientieren.",
-      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/"
+      "text": "Acht KI-Labore und Internetfirmen, darunter Google DeepMind, verpflichten sich zur Unterstützung der Migration zu Post-Quanten-Verschlüsselung, um AI-basierte Kryptografieattacken zu verhindern.",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
     }
   ]
 }

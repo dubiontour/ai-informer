@@ -1,5 +1,75 @@
 [
   {
+    "title": "2026 was the year that AI changed security forever",
+    "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+    "source": "Ars Technica AI",
+    "category": "News",
+    "pubDate": "2026-12-28T13:00:38.000Z"
+  },
+  {
+    "title": "I’m ready to hand my inbox over to AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-28T13:00:00.000Z"
+  },
+  {
+    "title": "The year AI broke our faith in the written world",
+    "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-28T12:30:00.000Z"
+  },
+  {
+    "title": "The AI race to where?",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-28T12:00:00.000Z"
+  },
+  {
+    "title": "Math Drama Is Officially the Sexiest Drama",
+    "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-28T11:00:00.000Z"
+  },
+  {
+    "title": "The Most Dangerous People on the Internet in 2026",
+    "link": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-28T10:00:00.000Z"
+  },
+  {
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-27T22:15:00.000Z"
+  },
+  {
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-27T19:32:22.000Z"
+  },
+  {
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-27T17:00:00.000Z"
+  },
+  {
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "source": "Google DeepMind",
+    "category": "Research",
+    "pubDate": "2026-12-27T14:50:31.000Z"
+  },
+  {
     "title": "Vibe Printing Is the Future of Manufacturing",
     "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
     "source": "Wired AI",
@@ -2672,12 +2742,5 @@
     "source": "TechCrunch AI",
     "category": "News",
     "pubDate": "2026-11-28T14:00:00.000Z"
-  },
-  {
-    "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-    "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-27T14:00:00.000Z"
   }
 ]
