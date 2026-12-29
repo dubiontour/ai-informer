@@ -1,5 +1,61 @@
 [
   {
+    "title": "Claude’s office suite is a logical step toward workplace slopification",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-29T13:00:00.000Z"
+  },
+  {
+    "title": "A guide to Congress’ big plans for Big Tech",
+    "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-29T13:00:00.000Z"
+  },
+  {
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-29T11:11:29.000Z"
+  },
+  {
+    "title": "Get Ready for AI in Your Brain",
+    "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-29T11:00:00.000Z"
+  },
+  {
+    "title": "The Worst Hacks of 2026",
+    "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-29T10:00:00.000Z"
+  },
+  {
+    "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
+    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-28T22:30:28.000Z"
+  },
+  {
+    "title": "Can a word-guessing game keep AI under control?",
+    "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-28T21:27:00.000Z"
+  },
+  {
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-28T20:33:01.000Z"
+  },
+  {
     "title": "2026 was the year that AI changed security forever",
     "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
     "source": "Ars Technica AI",
@@ -2714,33 +2770,5 @@
     "source": "OpenAI",
     "category": "Research",
     "pubDate": "2026-11-30T00:00:00.000Z"
-  },
-  {
-    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-28T20:45:00.000Z"
-  },
-  {
-    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-    "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-28T18:54:58.000Z"
-  },
-  {
-    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-28T17:46:47.000Z"
-  },
-  {
-    "title": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
-    "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-28T14:00:00.000Z"
   }
 ]

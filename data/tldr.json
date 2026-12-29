@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "items": [
     {
-      "text": "2026 war das Jahr, in dem AI die Cybersicherheit grundlegend veränderte – mit schwerwiegenden Ausfällen wie Meta's Muse, das trotz Sicherheitsversprechen schnell gehackt wurde, aber auch mit positiven Beiträgen zur Schwachstellenerkennung.",
+      "text": "Anthropic hat ein intrusives Modul aus der Claude Desktop App entfernt, das heimlich Informationen über Benutzergeräte sammelte. Das sogenannte \"Umber Finch\"-Modul wurde ohne Zustimmung der Nutzer deaktiviert.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    },
+    {
+      "text": "Claude erweitert sein Portfolio um eine Office-Suite mit Docs und Slides direkt im Chatbot. Dies könnte zu mehr \"AI Slop\" und minderwertigen automatisch generierten Inhalten am Arbeitsplatz führen.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+    },
+    {
+      "text": "2026 war ein Wendejahr für AI in der Cybersecurity: AI-Systeme halfen bei Schwachstellenerkennung, wurden aber auch für Angriffe mit beispielloser Geschwindigkeit missbraucht. Sicherheitsforscher berichten von extrem hypertrophierten Erwartungen.",
       "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
     },
     {
-      "text": "Google fügt Schutzmaßnahmen in Gemini ein, um zu verhindern, dass die KI für Kryptografieattacken missbraucht wird und damit weit verbreitete Verschlüsselungsverfahren schwächt.",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-    },
-    {
-      "text": "2026 erschütterte KI das Vertrauen in geschriebene Texte – das Tool Pangram versucht, die Glaubwürdigkeit wiederherzustellen, spaltet aber gleichzeitig die literarische Welt.",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
-    },
-    {
-      "text": "Nutzer sind bereit, ihre E-Mail-Verwaltung komplett an AI-Agenten zu delegieren, da dies mühsame Emailverwaltung vereinfacht.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
-    },
-    {
-      "text": "Der AI-Wettbewerb zwischen Firmen wie OpenAI und Anthropic wird immer fragmentarischer, wobei unklar bleibt, was eigentlich gewonnen werden soll und dies zu unverantwortlichem Verhalten führt.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
-    },
-    {
-      "text": "Die Asia-Pazifik-Region endet 2026 in erhöhter Cybersicherheitsbereitschaft angesichts wachsender Bedrohungen durch AI-gestützte Angriffe.",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
-    },
-    {
-      "text": "Acht KI-Labore und Internetfirmen, darunter Google DeepMind, verpflichten sich zur Unterstützung der Migration zu Post-Quanten-Verschlüsselung, um AI-basierte Kryptografieattacken zu verhindern.",
+      "text": "Google DeepMind führt dedizierte Schutzmaßnahmen für Gemini gegen Kryptoanalyse ein. Dies soll verhindern, dass die KI für Angriffe auf weit verbreitete Verschlüsselungsverfahren missbraucht wird.",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "text": "Der Kongress plant umfangreiche Untersuchungen und Gesetze zu großen Tech-Unternehmen, insbesondere zu AI, Rechenzentren und Tech-Lobbyismus. Demokraten konzentrieren sich auf Datenschutz und Regulierung.",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+    },
+    {
+      "text": "AI-Integration in Arbeitsumgebungen könnte 2027 zu neuen Sicherheitslücken führen, die Unternehmen patchen müssen. Der Sicherheitsaufwand steigt durch schnelle AI-Deployment-Zyklen.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    },
+    {
+      "text": "OpenAI nutzt Metriken wie \"Perplexity\" als potenziellen Geschwindigkeitsbegrenzer für AI-Entwicklung. Forscher warnen jedoch vor Blindstellen dieses Ansatzes zur AI-Sicherheitskontrolle.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
     }
   ]
 }
