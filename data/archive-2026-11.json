@@ -1,5 +1,40 @@
 [
   {
+    "title": "AI learns from us. How can we learn from AI?",
+    "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+    "source": "MIT Tech Review",
+    "category": "News",
+    "pubDate": "2026-11-30T10:00:00.000Z"
+  },
+  {
+    "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+    "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-30T08:00:00.000Z"
+  },
+  {
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "link": "https://openai.com/business/customer-stories/netomi-2026",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-11-30T08:00:00.000Z"
+  },
+  {
+    "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+    "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-11-30T07:00:00.000Z"
+  },
+  {
+    "title": "People must remain in control of the future",
+    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "source": "OpenAI",
+    "category": "Research",
+    "pubDate": "2026-11-30T00:00:00.000Z"
+  },
+  {
     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
     "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
     "source": "TechCrunch AI",

@@ -1,5 +1,54 @@
 [
   {
+    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+    "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-30T11:00:48.000Z"
+  },
+  {
+    "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+    "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-30T11:00:00.000Z"
+  },
+  {
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-30T00:02:26.000Z"
+  },
+  {
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-29T23:23:56.000Z"
+  },
+  {
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-29T22:44:41.000Z"
+  },
+  {
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-29T20:15:00.000Z"
+  },
+  {
+    "title": "PlayStation has been training AI on your personal data for months",
+    "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-29T13:57:14.000Z"
+  },
+  {
     "title": "Claude’s office suite is a logical step toward workplace slopification",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
     "source": "The Verge AI",
@@ -2735,40 +2784,5 @@
     "source": "MIT Tech Review",
     "category": "News",
     "pubDate": "2026-11-30T13:00:00.000Z"
-  },
-  {
-    "title": "AI learns from us. How can we learn from AI?",
-    "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-    "source": "MIT Tech Review",
-    "category": "News",
-    "pubDate": "2026-11-30T10:00:00.000Z"
-  },
-  {
-    "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-    "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-30T08:00:00.000Z"
-  },
-  {
-    "title": "Netomi unlocks the agentic web for the enterprise",
-    "link": "https://openai.com/business/customer-stories/netomi-2026",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-30T08:00:00.000Z"
-  },
-  {
-    "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
-    "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-11-30T07:00:00.000Z"
-  },
-  {
-    "title": "People must remain in control of the future",
-    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-11-30T00:00:00.000Z"
   }
 ]
