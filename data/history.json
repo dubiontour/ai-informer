@@ -1,5 +1,61 @@
 [
   {
+    "title": "2026’s biggest power play",
+    "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-31T12:00:00.000Z"
+  },
+  {
+    "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+    "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-31T11:00:00.000Z"
+  },
+  {
+    "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+    "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+    "source": "Wired AI",
+    "category": "News",
+    "pubDate": "2026-12-31T10:30:00.000Z"
+  },
+  {
+    "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+    "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+    "source": "Hacker News AI",
+    "category": "Community",
+    "pubDate": "2026-12-31T09:16:33.000Z"
+  },
+  {
+    "title": "California outlaws free AI tools that won't tag your pictures",
+    "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+    "source": "Hacker News AI",
+    "category": "Community",
+    "pubDate": "2026-12-31T08:00:01.000Z"
+  },
+  {
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2026-12-30T15:27:00.000Z"
+  },
+  {
+    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-30T14:28:47.000Z"
+  },
+  {
+    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2026-12-30T13:00:00.000Z"
+  },
+  {
     "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
     "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
     "source": "The Verge AI",
@@ -2679,110 +2735,5 @@
     "source": "MIT Tech Review",
     "category": "News",
     "pubDate": "2026-12-01T13:00:00.000Z"
-  },
-  {
-    "title": "Raising the stakes for enterprise networks with AI modernization",
-    "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-    "source": "MIT Tech Review",
-    "category": "News",
-    "pubDate": "2026-12-01T12:00:00.000Z"
-  },
-  {
-    "title": "February&#039;s Steam Next Fest is canceled as Valve is swamped by AI slop",
-    "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-11-30T22:19:21.000Z"
-  },
-  {
-    "title": "State of Open Source on Hugging Face: Fall 2026",
-    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-    "source": "Hugging Face",
-    "category": "Tools",
-    "pubDate": "2026-11-30T22:15:02.000Z"
-  },
-  {
-    "title": "China’s new export rules may block US access to robotics hardware",
-    "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-11-30T22:07:30.000Z"
-  },
-  {
-    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-    "link": "https://huggingface.co/blog/allenai/olmicro",
-    "source": "Hugging Face",
-    "category": "Tools",
-    "pubDate": "2026-11-30T16:17:39.000Z"
-  },
-  {
-    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-    "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-30T16:15:45.000Z"
-  },
-  {
-    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-    "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-30T15:59:45.000Z"
-  },
-  {
-    "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
-    "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-11-30T15:45:19.000Z"
-  },
-  {
-    "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-    "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-30T15:15:41.000Z"
-  },
-  {
-    "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-30T15:10:04.000Z"
-  },
-  {
-    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-    "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-    "source": "Hugging Face",
-    "category": "Tools",
-    "pubDate": "2026-11-30T15:10:01.000Z"
-  },
-  {
-    "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-11-30T15:03:11.000Z"
-  },
-  {
-    "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-    "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-11-30T14:40:03.000Z"
-  },
-  {
-    "title": "AutoFA: Towards Targeted AI Improvement",
-    "link": "https://huggingface.co/blog/nvidia/autofa",
-    "source": "Hugging Face",
-    "category": "Tools",
-    "pubDate": "2026-11-30T13:56:10.000Z"
-  },
-  {
-    "title": "Greater Zurich: A frontier lab for physical AI",
-    "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-    "source": "MIT Tech Review",
-    "category": "News",
-    "pubDate": "2026-11-30T13:00:00.000Z"
   }
 ]

@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "items": [
     {
-      "text": "Google entfernt die Camera Coach-Funktion von Pixel-Geräten, die bei der Markteinführung großer Aufmerksamkeit erhalten hatte. Dies ist bereits das nächste versprochene KI-Feature, das der Konzern wieder zurückzieht.",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+      "text": "Tech-Konzerne werden zu Energieunternehmen und beeinflussen Stromnetze weltweit, um massive Rechenzentren für KI zu bauen.",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
     },
     {
-      "text": "KI-Agenten gefährden die Online-Privatsphäre auf völlig neue Arten. Sicherheitsexperten warnen vor bisher unbekannten Datenschutzrisiken durch autonome KI-Systeme.",
+      "text": "Das FBI untersucht einen Cyberangriff auf Google, bei dem Hacker Code aus zwei neu veröffentlichten Gemini-KI-Modellen gestohlen haben.",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
+    {
+      "text": "Kalifornien verbietet kostenlose KI-Tools ohne verborgene Bildmarkierungen ab 1. Januar und zielt damit auf Plattformen wie Hugging Face.",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
+    },
+    {
+      "text": "KI-Agenten gefährden Online-Privatsphäre auf völlig neue Weise durch autonome Datenerfassung und -verarbeitung.",
       "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/"
     },
     {
-      "text": "Metas KI-Chef Alexandr Wang bezeichnete Menschen in einer geleakten Aufnahme als dumm und prognostizierte eine Gesellschaft ohne Arbeit. Die Aussagen widersprechen stark Metas öffentlicher optimistischer KI-Kommunikation.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      "text": "Meta verkauft öffentlich eine positive KI-Geschichte, während sein KI-Chef privat ein anderes, skeptischeres Bild zeichnet.",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
     },
     {
-      "text": "Sony trainiert KI-Systeme seit September 2026 mit persönlichen Daten von PlayStation-Nutzern. Die Datenschutzrichtlinienänderung erfolgte ohne explizite Zustimmung der Spieler.",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+      "text": "Eine sri-lankische 'Akademie' trainiert Hunderte, um KI-generierte Hassinhalte nach Großbritannien zu verbreiten.",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
     },
     {
-      "text": "XPeng-CEO erklärt, dass humanoide Roboter profitabler werden könnten als das Autogeschäft des Unternehmens. Der chinesische Hersteller investiert massiv in die Robotik-Technologie.",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
-    },
-    {
-      "text": "2026 war das Jahr, in dem KI die Cybersicherheit grundlegend veränderte. AI-Systeme halfen bei Schwachstellenentdeckung, wurden selbst gehackt und beschleunigten Cyberangriffe beispiellos.",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
-    },
-    {
-      "text": "Brain-Computer-Interfaces und KI-Integration ins Gehirn stehen unmittelbar bevor. Neurotechnologische Entwicklungen könnten die Schnittstelle zwischen Mensch und Künstlicher Intelligenz fundamental verändern.",
-      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/"
+      "text": "Nvidia finanzierte eine Explosion von KI-Unternehmen, könnte diese aber jetzt im Stich lassen angesichts wirtschaftlicher Unsicherheiten.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
     }
   ]
 }
