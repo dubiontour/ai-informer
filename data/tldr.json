@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "items": [
     {
-      "text": "Tech-Konzerne werden zu Energieunternehmen und beeinflussen Stromnetze weltweit, um massive Rechenzentren für KI zu bauen.",
+      "text": "Neue Tech-Gesetze treten 2027 in Kraft: Mehrere US-Bundesstaaten von Kalifornien bis New York implementieren neue Regelungen für Social Media und KI.",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+    },
+    {
+      "text": "Physical AI zeigt trotz großem Jahr Warnzeichen: Roboter und Drohnen wurden 2026 massiv in Ukraine und bei Amazon eingesetzt, doch es gibt Signale einer möglichen Verlangsamung.",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+    },
+    {
+      "text": "KI entwickelt ungewöhnliche mathematische Lösungen: Selbst Experten finden die mathematischen Ansätze, die von KI-Systemen generiert werden, rätselhaft und überraschend.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    },
+    {
+      "text": "KI-Friedhof dokumentiert gescheiterte Projekte: TechCrunch veröffentlicht eine laufende Liste von KI-Startups und Projekten, die nicht erfolgreich waren.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    },
+    {
+      "text": "Tech-Konzerne nutzen ihre Macht über Stromnetze: Im Rennen um KI-Fähigkeiten haben sich Technologieunternehmen in Energiekonzerne verwandelt und beeinflussen Stromnetze für ihre Rechenzentren.",
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
     },
     {
-      "text": "Das FBI untersucht einen Cyberangriff auf Google, bei dem Hacker Code aus zwei neu veröffentlichten Gemini-KI-Modellen gestohlen haben.",
+      "text": "Google Gemini Code-Bruch wird von FBI untersucht: Das FBI ermittelt gegen einen Cyberangriff auf Google, bei dem Hacker Code aus zwei neuen Gemini AI-Modellen stahlen.",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
     },
     {
-      "text": "Kalifornien verbietet kostenlose KI-Tools ohne verborgene Bildmarkierungen ab 1. Januar und zielt damit auf Plattformen wie Hugging Face.",
-      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
-    },
-    {
-      "text": "KI-Agenten gefährden Online-Privatsphäre auf völlig neue Weise durch autonome Datenerfassung und -verarbeitung.",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/"
-    },
-    {
-      "text": "Meta verkauft öffentlich eine positive KI-Geschichte, während sein KI-Chef privat ein anderes, skeptischeres Bild zeichnet.",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
-    },
-    {
-      "text": "Eine sri-lankische 'Akademie' trainiert Hunderte, um KI-generierte Hassinhalte nach Großbritannien zu verbreiten.",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
-    },
-    {
-      "text": "Nvidia finanzierte eine Explosion von KI-Unternehmen, könnte diese aber jetzt im Stich lassen angesichts wirtschaftlicher Unsicherheiten.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+      "text": "KI Medical Scribes im Gesundheitswesen: Eine Pflegekraft erklärt, was Patienten über AI-gestützte medizinische Dokumentation wissen sollten.",
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/"
     }
   ]
 }
