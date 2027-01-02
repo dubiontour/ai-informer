@@ -1,33 +1,33 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "items": [
     {
-      "text": "Neue Tech-Gesetze treten 2027 in Kraft: Mehrere US-Bundesstaaten von Kalifornien bis New York implementieren neue Regelungen für Social Media und KI.",
+      "text": "Plaud-Datenpanne: Hacker könnten Zugriff auf private Aufnahmen und Transkriptionen von Nutzern der KI-Recorder-App gehabt haben.",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    },
+    {
+      "text": "Anthropic gab unbeabsichtigte Weitergabe von Chat- und Standortdaten an Fraud-Prevention-Firma Sift über mehr als zwei Jahre zu.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
+    {
+      "text": "Neue Tech- und KI-Gesetze treten 2027 in mehreren US-Bundesstaaten in Kraft, darunter Kalifornien und New York.",
       "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
     },
     {
-      "text": "Physical AI zeigt trotz großem Jahr Warnzeichen: Roboter und Drohnen wurden 2026 massiv in Ukraine und bei Amazon eingesetzt, doch es gibt Signale einer möglichen Verlangsamung.",
+      "text": "Physische KI erlebte 2026 ein erfolgreiches Jahr mit Drohnen und Robotern, zeigt aber Warnsignale für mögliche Verlangsamung.",
       "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
     },
     {
-      "text": "KI entwickelt ungewöhnliche mathematische Lösungen: Selbst Experten finden die mathematischen Ansätze, die von KI-Systemen generiert werden, rätselhaft und überraschend.",
+      "text": "KI entwickelt mathematische Lösungen, die selbst für Experten ungewöhnlich und schwer zu verstehen sind.",
       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
     },
     {
-      "text": "KI-Friedhof dokumentiert gescheiterte Projekte: TechCrunch veröffentlicht eine laufende Liste von KI-Startups und Projekten, die nicht erfolgreich waren.",
+      "text": "TechCrunch veröffentlicht Übersicht gescheiterter KI-Projekte und Startups des Jahres 2026.",
       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
     },
     {
-      "text": "Tech-Konzerne nutzen ihre Macht über Stromnetze: Im Rennen um KI-Fähigkeiten haben sich Technologieunternehmen in Energiekonzerne verwandelt und beeinflussen Stromnetze für ihre Rechenzentren.",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
-    },
-    {
-      "text": "Google Gemini Code-Bruch wird von FBI untersucht: Das FBI ermittelt gegen einen Cyberangriff auf Google, bei dem Hacker Code aus zwei neuen Gemini AI-Modellen stahlen.",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
-    },
-    {
-      "text": "KI Medical Scribes im Gesundheitswesen: Eine Pflegekraft erklärt, was Patienten über AI-gestützte medizinische Dokumentation wissen sollten.",
-      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/"
+      "text": "Nutzer können durch benutzergesteuerte Algorithmen wieder mehr Kontrolle über ihre Social-Media-Feeds gewinnen.",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
     }
   ]
 }

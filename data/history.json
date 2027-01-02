@@ -1,5 +1,26 @@
 [
   {
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2027-01-01T21:08:31.000Z"
+  },
+  {
+    "title": "How to regain control of your feed if you’re sticking with social media",
+    "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "source": "TechCrunch AI",
+    "category": "News",
+    "pubDate": "2027-01-01T18:00:00.000Z"
+  },
+  {
+    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "source": "The Verge AI",
+    "category": "News",
+    "pubDate": "2027-01-01T16:56:47.000Z"
+  },
+  {
     "title": "Meet the new tech laws of 2027",
     "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
     "source": "The Verge AI",
@@ -2490,145 +2511,5 @@
     "source": "OpenAI",
     "category": "Research",
     "pubDate": "2026-12-03T12:00:00.000Z"
-  },
-  {
-    "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-    "link": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-12-03T10:00:00.000Z"
-  },
-  {
-    "title": "Pillsbury is rethinking access to its collective legal knowledge",
-    "link": "https://openai.com/business/customer-stories/pillsbury",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-12-03T08:00:00.000Z"
-  },
-  {
-    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-    "source": "Hugging Face",
-    "category": "Tools",
-    "pubDate": "2026-12-03T05:01:31.000Z"
-  },
-  {
-    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-    "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-12-03T02:10:36.000Z"
-  },
-  {
-    "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-    "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-12-03T00:00:00.000Z"
-  },
-  {
-    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-    "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-    "source": "Hacker News AI",
-    "category": "Community",
-    "pubDate": "2026-12-02T21:26:00.000Z"
-  },
-  {
-    "title": "Bernie Sanders declares AI a &#8216;national emergency&#8217; and calls upon Congress to &#8216;prevent a catastrophe for humanity&#8217;",
-    "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-12-02T20:46:53.000Z"
-  },
-  {
-    "title": "The demand for frontier intelligence",
-    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-12-02T20:00:00.000Z"
-  },
-  {
-    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-    "link": "https://openai.com/business/customer-stories/leave-a-nest",
-    "source": "OpenAI",
-    "category": "Research",
-    "pubDate": "2026-12-02T20:00:00.000Z"
-  },
-  {
-    "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-    "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-12-02T19:38:13.000Z"
-  },
-  {
-    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-    "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-    "source": "TechCrunch AI",
-    "category": "News",
-    "pubDate": "2026-12-02T19:29:16.000Z"
-  },
-  {
-    "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-    "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-    "source": "Ars Technica AI",
-    "category": "News",
-    "pubDate": "2026-12-02T19:21:36.000Z"
-  },
-  {
-    "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-    "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-12-02T19:01:43.000Z"
-  },
-  {
-    "title": "AI adoption is an org design problem",
-    "link": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-    "source": "Hacker News AI",
-    "category": "Community",
-    "pubDate": "2026-12-02T18:22:32.000Z"
-  },
-  {
-    "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-    "link": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
-    "source": "Wired AI",
-    "category": "News",
-    "pubDate": "2026-12-02T16:53:30.000Z"
-  },
-  {
-    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-    "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-12-02T16:00:00.000Z"
-  },
-  {
-    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-    "link": "https://huggingface.co/blog/allenai/molmoweb2",
-    "source": "Hugging Face",
-    "category": "Tools",
-    "pubDate": "2026-12-02T15:59:23.000Z"
-  },
-  {
-    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-    "source": "Hugging Face",
-    "category": "Tools",
-    "pubDate": "2026-12-02T15:06:47.000Z"
-  },
-  {
-    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-    "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-    "source": "Hacker News AI",
-    "category": "Community",
-    "pubDate": "2026-12-02T14:48:05.000Z"
-  },
-  {
-    "title": "OpenAI just dropped the cost of Dots by $80 a month",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-    "source": "The Verge AI",
-    "category": "News",
-    "pubDate": "2026-12-02T14:30:00.000Z"
   }
 ]
